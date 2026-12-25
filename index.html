@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Shamil Palathingal Portfolio</title>
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="Shamil Palathingal Portfolio">
+<meta property="og:description" content="ACCA finalist and B.Com graduate, looking for a trainee or junior role in audit, assurance or accounting.">
+<meta property="og:type" content="website">
+<meta name="description" content="Shamil Palathingal Portfolio. Mohammed Shamil P, ACCA finalist and B.Com graduate, looking for a trainee or junior role in audit, assurance or accounting.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#12303f;--soft:#4c6470;--teal:#17566b;--coral:#c4482f;--g:max(5vw,16px,calc(50vw - 600px))}
+*,::before{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Figtree,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3,.big{font-family:Outfit,Arial,sans-serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+h1{font-size:clamp(38px,5.2vw,52px)}h2{font-size:clamp(29px,3.6vw,40px);margin-bottom:36px}h3{font-size:21px;line-height:1.25}
+:focus-visible{outline:3px solid #ffb27d;outline-offset:3px}
+.band{padding:clamp(52px,7vw,96px) var(--g)}
+.soft{color:var(--soft)}
+.hero{position:relative;color:#fff;background:linear-gradient(105deg,#0e2f42 0%,#164a5e 38%,#7d6a72 60%,#e98a68 78%,#ffc793 100%);overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;padding:8px var(--g);font-weight:500;position:sticky;top:0;z-index:5;background:#0e2f42}
+nav a{color:#fff;text-decoration:none;padding:9px 0;min-height:44px;position:relative}
+nav a::after{content:'';position:absolute;left:0;right:0;bottom:4px;height:3px;border-radius:2px;background:#ffb27d;transform:scaleX(0);transition:transform .35s ease}
+nav a:hover::after,nav a[aria-current]::after{transform:scaleX(1)}
+nav .home{margin-right:auto;font:600 19px/1.4 Outfit,Arial,sans-serif}nav .home::after{display:none}
+.glide{transform:translateY(44px)}.glide.in{transform:none;transition:transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.top{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(24px,4vw,56px) var(--g) clamp(150px,17vw,220px)}
+.lead{font-size:clamp(19px,2.1vw,23px);line-height:1.45;margin:18px 0 10px;max-width:31ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:25px;border:2px solid #fff;background:transparent;color:#fff;font:600 16px Figtree,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:transform .25s ease}
+.btn:hover{transform:translateY(-2px)}.btn.main{background:#fff;color:var(--ink)}
+.sun{justify-self:center;width:min(100%,350px);position:relative;animation:rise 1.4s ease-out}
+.face{aspect-ratio:1;border-radius:50%;overflow:hidden;background:linear-gradient(170deg,#fff4d6,#ffd68f 48%,#ff9f6b);box-shadow:0 0 0 26px #ffe2b32e,0 0 0 60px #ffe2b31c}
+.face img{display:block;width:86%;height:auto;margin:5% auto 0}
+.sun p{position:relative;width:fit-content;max-width:310px;margin:-22px auto 0;background:#fff;color:var(--ink);border-radius:22px;padding:12px 20px;display:flex;align-items:center;gap:14px;font-size:15px;line-height:1.3;font-weight:500}
+.sun .big{font-size:29px;white-space:nowrap;flex:none;color:var(--coral)}
+@keyframes rise{from{transform:translateY(50px)}}
+.sea{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(130px,15vw,200px);display:block}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;position:relative}
+.path::before{content:'';position:absolute;top:13px;left:0;right:0;height:6px;border-radius:3px;background:linear-gradient(90deg,#17566b,#8a6a70,#e98a68,#ffc793)}
+.path li{position:relative;padding-top:52px}
+.path li::before{content:'';position:absolute;top:0;left:0;width:32px;height:32px;border-radius:50%;background:var(--c);border:6px solid #fff;box-shadow:0 0 0 2px var(--c)}
+.path p{margin-top:6px}.path .when{margin:0 0 6px;font-weight:600;color:var(--teal);font-size:16px}
+.acca{margin-top:64px}.acca>h3{font-size:26px}
+.inst{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px;margin:24px 0}
+.inst>li{border-top:6px solid var(--c);padding-top:16px}.inst h4{font:600 20px/1.25 Outfit,Arial,sans-serif;margin:0}
+.inst ul{margin-top:10px}.inst ul li{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:baseline;padding:9px 0;border-bottom:1px solid #e3e8ea}
+.inst b{font:600 20px Outfit,Arial,sans-serif;color:var(--teal)}.inst .au,.inst .au b{color:var(--coral);font-weight:600}
+.wait{background:#ffeadb;border-radius:18px;padding:14px 22px}.wait b{color:var(--coral);margin-right:8px}
+.skills{background:linear-gradient(180deg,#fff,#ffeadb)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.grid li{border-radius:22px;padding:26px 24px 30px;color:#fff;background:var(--b)}
+.grid p{margin-top:10px}
+.tools{display:flex;flex-wrap:wrap;gap:10px 12px;margin-top:28px;align-items:center}.tools li{background:#fff;border-radius:20px;padding:7px 18px;font-weight:500}
+.work{background:linear-gradient(180deg,#ffeadb,#fff)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:20px 40px}
+.job ul{display:grid;gap:12px;max-width:66ch}.job li{padding-left:32px;position:relative}
+.job li::before{content:'';position:absolute;left:3px;top:6px;width:7px;height:13px;border:solid var(--coral);border-width:0 3px 3px 0;transform:rotate(42deg)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,5vw,72px)}
+.two h2{font-size:28px;margin-bottom:16px}.two li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:13px 0;border-bottom:1px solid #e3e8ea}
+.contact{color:#fff;background:linear-gradient(105deg,#0e2f42,#17566b 55%,#2f7f8c)}.contact h2{margin-bottom:12px}
+.mail{display:block;width:fit-content;max-width:100%;color:#fff;font:600 clamp(19px,3.6vw,38px)/1.3 Outfit,Arial,sans-serif;margin-top:24px;text-decoration-thickness:2px;text-underline-offset:6px;overflow-wrap:anywhere}
+.cvband{background:linear-gradient(180deg,#fff,#ffeadb 30%,#ffd3b4)}
+.cvtop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px;max-width:900px;margin:0 auto 26px}.cvtop h2{margin:0}.btn.dl{background:var(--ink);border-color:var(--ink);color:#fff}
+.cv{background:#fff;max-width:900px;margin:auto;padding:clamp(24px,5vw,60px) clamp(18px,5vw,64px);border-radius:6px;box-shadow:0 18px 50px #7a3a1f2e;font-size:16px;line-height:1.5}
+.cv a{color:var(--teal)}.cv header{text-align:center}.cv h3{font-size:28px;margin-bottom:4px}.cv h4{font:600 18px Outfit,Arial,sans-serif;margin:24px 0 10px;padding-bottom:5px;border-bottom:2px solid var(--ink)}
+.cv ul{list-style:disc;padding-left:20px;display:grid;gap:5px}.cv li::marker{color:var(--coral)}
+.r{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;margin:12px 0 6px}
+footer a{color:inherit;padding:8px 0;margin:-8px 0}
+footer{background:#0e2f42;color:#dbe7eb;padding:20px var(--g);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;font-size:15px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){
+.hero{background:linear-gradient(176deg,#0e2f42 0%,#164a5e 42%,#8a6a70 58%,#e98a68 74%,#ffc793 100%)}
+.top,.job,.two,.path,.inst{grid-template-columns:minmax(0,1fr)}.top{gap:56px}.sun{width:min(68vw,270px)}nav{gap:0 15px;justify-content:space-between}nav .home{display:none}
+.path{gap:30px}.path li{padding:2px 0 0 54px}.path::before{top:6px;bottom:20px;left:13px;right:auto;width:6px;height:auto;background:linear-gradient(#17566b,#8a6a70,#e98a68,#ffc793)}}
+@media(max-width:480px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sun{animation:none}.btn,nav a::after{transition:none}}
+</style></head><body>
+<nav aria-label="Main"><a class="home" href="#top">Mohammed Shamil P</a><a href="#path">My path</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
+<div class="hero" id="top">
+<div class="top"><div><h1>Mohammed Shamil&nbsp;P</h1>
+<p class="lead">ACCA finalist and B.Com graduate, looking for a trainee or junior role in audit, assurance or accounting.</p>
+<p>Calicut, Kerala. Open to relocate, available to join immediately.</p>
+<div class="btns"><a class="btn main" href="#contact">Contact me</a><a class="btn" href="#cv">Read my CV</a><a class="btn" href="https://www.linkedin.com/in/shamil-palathingal-7b41382a3/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="sun"><div class="face"><img src="photo.webp" width="366" height="472" alt="Portrait of Mohammed Shamil P in a dark suit and glasses"></div><p><span class="big">12 of 13</span> ACCA papers completed, final result awaited</p></div></div>
+<svg class="sea" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="a"><stop stop-color="#1d5a6e"/><stop offset=".6" stop-color="#a87470"/><stop offset="1" stop-color="#f2a27a"/></linearGradient><linearGradient id="b"><stop stop-color="#123f52"/><stop offset=".6" stop-color="#3a6470"/><stop offset="1" stop-color="#c97a66"/></linearGradient><linearGradient id="c"><stop stop-color="#0c2a3b"/><stop offset="1" stop-color="#2f7180"/></linearGradient></defs>
+<path fill="url(#a)" d="M0 55Q180 20 360 55T720 55T1080 55T1440 55V200H0Z"/><path fill="url(#b)" d="M0 95Q240 60 480 95T960 95T1440 95V200H0Z"/><path fill="url(#c)" d="M0 132Q360 166 720 132T1440 132V200H0Z"/><path fill="#fff" d="M0 176Q360 196 720 176T1440 176V200H0Z"/></svg>
+</div>
+<main>
+<section class="band" id="path"><h2>My path so far</h2><ol class="path">
+<li style="--c:#17566b"><p class="when">2021 to 2024</p><h3>B.Com, Computer Application</h3><p class="soft">Regular degree at PMST College, Calicut University. A solid base in accounting and financial reporting.</p></li>
+<li style="--c:#8a6a70"><p class="when">June to November 2024</p><h3>Junior Accountant</h3><p class="soft">PA Fruits. Daily books, invoices, receivables and reconciliations.</p></li>
+<li style="--c:#d9704f"><p class="when">June 2024 to present</p><h3>ACCA finalist</h3><p class="soft">Since December 2024, focused on finishing my remaining papers. The last one, SBL, is written.</p></li>
+<li style="--c:#f5ae78"><p class="when">Next</p><h3>An audit team</h3><p class="soft">A trainee or junior role where I can apply what I know and keep growing.</p></li></ol><div class="acca"><h3>My ACCA journey</h3><p class="soft">Where I studied for my papers. The two audit papers are in coral.</p><ol class="inst"><li style="--c:#17566b"><h4>Xylem Learning</h4><p class="soft">Three papers, Calicut</p><ul><li><b>FR</b><span>Financial Reporting</span></li><li><b>FM</b><span>Financial Management</span></li><li class=au><b>AA</b><span>Audit and Assurance</span></li></ul></li><li style="--c:#8a6a70"><h4>Instil Commerce Hub</h4><p class="soft">Four papers</p><ul><li><b>PM</b><span>Performance Management</span></li><li><b>SBR</b><span>Strategic Business Reporting</span></li><li><b>AFM</b><span>Advanced Financial Management</span></li><li class=au><b>AAA</b><span>Advanced Audit and Assurance</span></li></ul></li><li style="--c:#d9704f"><h4>Mishal Commerce Hub</h4><p class="soft">One paper, result awaited</p><ul><li><b>SBL</b><span>Strategic Business Leader</span></li></ul></li></ol><p class="wait"><b>Now</b> Waiting for my SBL result, the last of my 13 papers.</p></div></section>
+<section class="band skills" id="skills"><h2>What I bring to an audit team</h2><ul class="grid">
+<li style="--b:linear-gradient(150deg,#0e2f42,#17566b)"><h3>Audit and assurance</h3><p>Audit planning, sampling, documentation and analytical review, learned through ACCA and EY Forage.</p></li>
+<li style="--b:linear-gradient(150deg,#17566b,#28707f)"><h3>Risk and fraud</h3><p>Risk assessment, internal controls and spotting red flags for error or fraud, learned through ACCA.</p></li>
+<li style="--b:linear-gradient(150deg,#5d5464,#8d5a5f)"><h3>Financial reporting</h3><p>Working knowledge of IFRS and IAS, preparing and interpreting basic financial information.</p></li>
+<li style="--b:linear-gradient(150deg,#9a4c48,#bd4a33)"><h3>Accounting</h3><p>Bookkeeping, ledgers, and bank, supplier and customer reconciliations, done hands-on at PA Fruits.</p></li></ul>
+<ul class="tools" aria-label="Software"><li>Excel</li><li>Power BI</li><li>Xero</li><li>QuickBooks</li><li>Word</li><li>SQL (basic)</li></ul></section>
+<section class="band work" id="work"><h2>Hands-on accounting experience</h2><div class="job"><div><h3>Junior Accountant</h3><p>PA Fruits</p><p class="soft">June to November 2024</p></div>
+<ul><li>Recorded daily cash book and expense entries accurately and on time.</li><li>Processed supplier invoices and followed up on receivables to support timely collections and correct payments.</li><li>Maintained ledgers and reconciled accounts to keep financial records accurate and up to date.</li><li>Prepared reports and maintained financial data using accounting software and Microsoft Excel.</li><li>Organised and filed financial documents so records were complete and easy to find.</li></ul></div></section>
+<section class="band two" style="padding-top:0"><div><h2>Certifications</h2><ul><li><span>EY Forage Audit Job Simulation</span><span class="soft">2025</span></li><li><span>Data Analytics</span><span class="soft">Power BI, Advanced Excel, SQL</span></li><li>QuickBooks Online</li><li>Xero</li></ul></div><div><h2>Languages</h2><ul><li><span>Malayalam</span><span class="soft">Native</span></li><li><span>English</span><span class="soft">Read, speak, write</span></li><li><span>Hindi</span><span class="soft">Speak</span></li></ul></div></section>
+<section class="band cvband" id="cv"><div class="cvtop"><h2>My CV</h2><a class="btn dl" href="Mohammed-Shamil-P-CV.pdf" download>Download CV (PDF)</a></div><article class="cv">
+<header><h3>Mohammed Shamil P</h3><p><b>ACCA Finalist | B.Com Graduate</b></p><p>Calicut, Kerala (Open to relocate) | <a href="mailto:shamilpalathingaljob@gmail.com">shamilpalathingaljob@gmail.com</a> | <a href="https://www.linkedin.com/in/shamil-palathingal-7b41382a3/" target="_blank" rel="noopener">LinkedIn</a></p></header>
+<h4>Professional summary</h4><p>ACCA Finalist (12 of 13 papers completed, final paper result awaited) and B.Com (Computer Application) graduate with five months of hands-on experience as a Junior Accountant, handling daily entries, supplier invoices, receivables and ledger reconciliations. Built audit and assurance knowledge through ACCA and the EY Forage Audit Job Simulation, and comfortable working in Excel, Xero, QuickBooks and Power BI. Looking for a trainee or junior role in an audit, assurance or accounting team.</p>
+<h4>Professional experience</h4><div class="r"><b>Junior Accountant | PA Fruits</b><b>June 2024 – November 2024</b></div><ul><li>Recorded daily cash book and expense entries accurately and on time.</li><li>Processed supplier invoices and followed up on receivables to support timely collections and correct payments.</li><li>Maintained ledgers and reconciled accounts to keep financial records accurate and up to date.</li><li>Prepared reports and maintained financial data using accounting software and Microsoft Excel.</li><li>Organised and filed financial documents so records were complete and easy to find.</li></ul><h4>Education</h4><div class="r"><b>Association of Chartered Certified Accountants (ACCA) – ACCA Finalist</b><b>June 2024 – Present</b></div><ul><li>12 of 13 papers completed; final paper, Strategic Business Leader (SBL), written and result awaited.</li><li>Since December 2024, focused on completing the remaining ACCA papers.</li><li>Studied IFRS/IAS, audit and assurance, and accounting and auditing standards, and how they apply to real business scenarios.</li></ul><div class="r"><b>Bachelor of Commerce (B.Com) – Computer Application, PMST College, Calicut University</b><b>June 2021 – April 2024</b></div><ul><li>Combined commerce and accounting coursework with computer application skills.</li><li>Developed a solid foundation in accounting, financial reporting and business fundamentals.</li></ul><h4>Skills and competencies</h4><ul><li><b>Financial Reporting &amp; Standards:</b> Working knowledge of IFRS/IAS from ACCA; able to prepare and interpret basic financial information in line with these standards.</li><li><b>Audit &amp; Assurance (ACCA and EY Forage):</b> Audit planning, audit sampling, documentation and analytical review, learned through ACCA and the EY Forage Audit Job Simulation.</li><li><b>Risk &amp; Internal Controls (ACCA):</b> Risk assessment, internal controls and spotting red flags that may point to error or fraud.</li><li><b>Bookkeeping &amp; Reconciliation:</b> Recording transactions, maintaining ledgers and matching records with bank, supplier and customer balances, done hands-on at PA Fruits.</li><li><b>Data Analysis &amp; Reporting:</b> Financial statement analysis and reporting using Excel, Power BI and basic SQL.</li><li><b>Digital Tools &amp; Software:</b> MS Excel, MS Word, Power BI, Xero, QuickBooks and SQL (basic).</li><li><b>Soft Skills:</b> Careful with detail, honest and reliable with deadlines; communicates clearly and works well in a team.</li></ul><h4>Languages</h4><ul><li>English (Read, Speak, Write)</li><li>Hindi (Speak)</li><li>Malayalam (Native)</li></ul><h4>Additional information</h4><ul><li><b>Certifications:</b> Data Analytics (Power BI, Advanced Excel, SQL); EY Forage Audit Job Simulation (2025); QuickBooks Online; Xero.</li><li>Values integrity, accuracy and professionalism in all work, and committed to continuous learning.</li></ul></article></section>
+<section class="band contact" id="contact"><h2>Hiring for audit?</h2><p>I would be glad to talk about trainee and junior roles in audit, assurance and accounting.</p>
+<a class="mail" id="mail" href="mailto:shamilpalathingaljob@gmail.com">shamilpalathingaljob@gmail.com</a>
+<div class="btns"><button class="btn main" id="copy" type="button" aria-live="polite">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/shamil-palathingal-7b41382a3/" target="_blank" rel="noopener">Message me on LinkedIn</a></div></section>
+</main><footer><span>Mohammed Shamil P, Calicut, Kerala</span><a href="#top">Back to top</a></footer>
+<script>{
+const links=[...document.querySelectorAll('nav a:not(.home)')],secs=links.map(a=>document.querySelector(a.hash));
+const mark=()=>{const end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;let n=-1;secs.forEach((e,i)=>{if(e.getBoundingClientRect().top<innerHeight*.4)n=i});if(end)n=secs.length-1;links.forEach((a,i)=>i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.path li,.inst>li,.grid li,.job>*,.two>div,.cv').forEach(e=>{e.style.setProperty('--d',[...e.parentNode.children].indexOf(e)%4*.09+'s');e.classList.add('glide');io.observe(e)});
+}
+const b=document.getElementById('copy'),m=document.getElementById('mail');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(m.textContent);b.textContent='Copied'}catch{getSelection().selectAllChildren(m);b.textContent='Selected, now copy it'}setTimeout(()=>b.textContent='Copy email address',2500)});
+}</script></body></html>
