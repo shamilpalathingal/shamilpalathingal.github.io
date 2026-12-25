@@ -1,0 +1,43 @@
+# The sentences the website shows for each ACCA status.
+# You normally do not need this file. Change acca_status in details.yml.
+
+waiting:
+  title: "ACCA finalist"
+  cv_title: "ACCA Finalist"
+  papers_done: 12
+  ring_note: "completed, final result awaited"
+  path_text: "Since December 2024, focused on finishing my remaining papers. The last one, SBL, is written."
+  sbl_note: "One paper, result awaited"
+  now: "Waiting for my SBL result, the last of my 13 papers."
+  recruiter_view: "12 of 13 papers done, SBL result awaited"
+  cv_summary: "12 of 13 papers completed, final paper result awaited"
+  cv_points:
+    - "12 of 13 papers completed; final paper, Strategic Business Leader (SBL), written and result awaited."
+    - "Since December 2024, focused on completing the remaining ACCA papers."
+
+studying:
+  title: "ACCA finalist"
+  cv_title: "ACCA Finalist"
+  papers_done: 12
+  ring_note: "completed, final paper in progress"
+  path_text: "Since December 2024, focused on finishing my remaining papers. SBL is the last one."
+  sbl_note: "One paper, in progress"
+  now: "Preparing for SBL, the last of my 13 papers."
+  recruiter_view: "12 of 13 papers done, SBL in progress"
+  cv_summary: "12 of 13 papers completed, final paper in progress"
+  cv_points:
+    - "12 of 13 papers completed; final paper, Strategic Business Leader (SBL), in progress."
+    - "Since December 2024, focused on completing the remaining ACCA papers."
+
+affiliate:
+  title: "ACCA Affiliate"
+  cv_title: "ACCA Affiliate"
+  papers_done: 13
+  ring_note: "completed"
+  path_text: "All 13 papers passed, finishing with SBL."
+  sbl_note: "One paper, my last"
+  now: "ACCA Affiliate, with all 13 papers passed."
+  recruiter_view: "ACCA Affiliate, all 13 papers passed"
+  cv_summary: "all 13 papers passed"
+  cv_points:
+    - "All 13 papers passed, including Strategic Business Leader (SBL)."

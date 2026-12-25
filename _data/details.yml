@@ -1,0 +1,113 @@
+# =====================================================================
+#  MY WEBSITE DETAILS
+#  Change the words here and the whole website updates by itself.
+#
+#  Three rules:
+#   1. Only change the words between the "quote marks". Keep the marks.
+#   2. Keep the spaces at the start of each line exactly as they are.
+#   3. Lines starting with # are notes. The website ignores them.
+#
+#  If something goes wrong, the website keeps showing the last good version.
+# =====================================================================
+
+
+# ---------- 1. ACCA STATUS ----------
+# Use one of these three words:
+#   waiting     SBL is written and I am waiting for the result
+#   studying    I am preparing to sit SBL again
+#   affiliate   I passed SBL and ACCA has confirmed I am an affiliate
+
+acca_status: "waiting"
+
+
+# ---------- 2. CERTIFICATES ----------
+# To add one, copy the 3 lines of a certificate, paste them below the last
+# one and change the words.
+#   name      the title on the card
+#   note      the small text under it
+#   cv_line   how it is written in the CV section of the website
+# To show a "View certificate" button, upload the file to the website and
+# add a 4th line under cv_line, like this:
+#     file: "my-certificate.pdf"
+
+certificates:
+  - name: "EY Forage Audit Job Simulation"
+    note: "Completed online, 2025"
+    cv_line: "EY Forage Audit Job Simulation (2025)"
+
+  - name: "Data Analytics"
+    note: "Power BI, Advanced Excel, SQL"
+    cv_line: "Data Analytics (Power BI, Advanced Excel, SQL)"
+
+  - name: "QuickBooks Online"
+    note: "Accounting software"
+    cv_line: "QuickBooks Online"
+
+  - name: "Xero"
+    note: "Accounting software"
+    cv_line: "Xero"
+
+
+# ---------- 3. EVERYDAY DETAILS ----------
+
+email: "shamilpalathingaljob@gmail.com"
+location: "Calicut, Kerala"
+relocate: "Open to relocate"
+availability: "available to join immediately"
+availability_short: "Can join immediately"
+
+# This finishes the sentence "ACCA finalist and B.Com graduate, ..."
+looking_for: "looking for a trainee or junior role in audit, assurance or accounting"
+target_role: "Trainee or junior in audit, assurance or accounting"
+
+software:
+  - "Excel"
+  - "Power BI"
+  - "Xero"
+  - "QuickBooks"
+  - "Word"
+  - "SQL (basic)"
+
+
+# ---------- 4. JOBS (newest first) ----------
+# To add a job, copy a whole job, from "- title" to its last point, and
+# paste it above the first one.
+
+jobs:
+  - title: "Junior Accountant"
+    company: "PA Fruits"
+    dates: "June to November 2024"
+    cv_dates: "June 2024 – November 2024"
+    points:
+      - "Recorded daily cash book and expense entries accurately and on time."
+      - "Processed supplier invoices and followed up on receivables to support timely collections and correct payments."
+      - "Maintained ledgers and reconciled accounts to keep financial records accurate and up to date."
+      - "Prepared reports and maintained financial data using accounting software and Microsoft Excel."
+      - "Organised and filed financial documents so records were complete and easy to find."
+
+
+# ---------- 5. MY PATH SO FAR ----------
+# The step with the title "ACCA" writes itself from the ACCA status above.
+
+path:
+  - when: "2021 to 2024"
+    title: "B.Com, Computer Application"
+    text: "Regular degree at PMST College, Calicut University. A solid base in accounting and financial reporting."
+
+  - when: "June to November 2024"
+    title: "Junior Accountant"
+    text: "PA Fruits. Daily books, invoices, receivables and reconciliations."
+
+  - when: "June 2024 to present"
+    title: "ACCA"
+
+  - when: "Next"
+    title: "An audit team"
+    text: "A trainee or junior role where I can apply what I know and keep growing."
+
+
+# ---------- 6. CV SUMMARY ON THE WEBSITE ----------
+# The start, "ACCA Finalist (...) and B.Com (Computer Application) graduate",
+# writes itself from the ACCA status above. This is the rest of it.
+
+cv_summary: "with five months of hands-on experience as a Junior Accountant, handling daily entries, supplier invoices, receivables and ledger reconciliations. Built audit and assurance knowledge through ACCA and the EY Forage Audit Job Simulation, and comfortable working in Excel, Xero, QuickBooks and Power BI. Looking for a trainee or junior role in an audit, assurance or accounting team."
