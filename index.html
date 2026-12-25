@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en" data-look="pear"><head><meta charset="utf-8">
 <title>Shamil Palathingal Portfolio</title>
 <link rel="icon" href="icon.png">
 <meta property="og:title" content="Shamil Palathingal Portfolio">
@@ -7,7 +7,7 @@
 <meta property="og:type" content="website">
 <meta name="description" content="Shamil Palathingal Portfolio. Mohammed Shamil P, ACCA finalist and B.Com graduate, looking for a trainee or junior role in audit, assurance or accounting.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Sora:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--ink:#12303f;--soft:#4c6470;--teal:#17566b;--coral:#c4482f;--g:max(5vw,16px,calc(50vw - 600px))}
 *,::before{box-sizing:border-box;min-width:0}
@@ -77,48 +77,429 @@ footer{background:#0e2f42;color:#dbe7eb;padding:20px var(--g);display:flex;flex-
 .path{gap:30px}.path li{padding:2px 0 0 54px}.path::before{top:6px;bottom:20px;left:13px;right:auto;width:6px;height:auto;background:linear-gradient(#17566b,#8a6a70,#e98a68,#ffc793)}}
 @media(max-width:480px){.grid{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sun{animation:none}.btn,nav a::after{transition:none}}
-</style></head><body>
-<nav aria-label="Main"><a class="home" href="#top">Mohammed Shamil P</a><a href="#path">My path</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
+/* ---------- looks ---------- */
+:root{--bg:#fff;--tint:#ffeadb;--line:#e3e8ea;--chip:#fff;--key:#17566b;--hot:#c4482f;--glow:#ffb27d;--nav:#0e2f42;
+--wait:#ffeadb;--disc:linear-gradient(170deg,#fff4d6,#ffd68f 48%,#ff9f6b);--halo:#ffe2b32e;--halo2:#ffe2b31c;
+--end:linear-gradient(105deg,#0e2f42,#17566b 55%,#2f7f8c);--foot:#0e2f42;--cvbg:linear-gradient(180deg,#fff,#ffeadb 30%,#ffd3b4);
+--c1:#17566b;--c2:#8a6a70;--c3:#d9704f;--c4:#f5ae78;--b1:linear-gradient(150deg,#0e2f42,#17566b);--b2:linear-gradient(150deg,#17566b,#28707f);--b3:linear-gradient(150deg,#5d5464,#8d5a5f);--b4:linear-gradient(150deg,#9a4c48,#bd4a33);
+--load:#0e2f42;--set:linear-gradient(#ffe2a8,#ff9f6b);--w1:#1d5a6e;--w2:#0e2f42;--rad:22px;--head:Outfit,Arial,sans-serif;--body:Figtree,Arial,sans-serif;--ring:#e98a6833}
+/* navy, cyan, ghost white, neon pear */
+[data-look=pear]{color-scheme:dark;--ink:#f8f8ff;--soft:#aebfdc;--bg:#081530;--tint:#0e2247;--line:#25406f;--chip:#14305e;--key:#2fd3ee;--teal:#2fd3ee;--hot:#d6f23c;--coral:#d6f23c;--glow:#d6f23c;--nav:#050e22;
+--wait:#14305e;--disc:radial-gradient(circle at 36% 28%,#f4ff9e,#d6f23c 62%,#b5d420);--halo:#d6f23c24;--halo2:#2fd3ee1a;
+--end:linear-gradient(180deg,#081530,#0b3a63);--foot:#040b1c;--cvbg:linear-gradient(180deg,#081530,#0d3058 40%,#081530);
+--c1:#2fd3ee;--c2:#7fb4ff;--c3:#d6f23c;--c4:#f8f8ff;--b1:linear-gradient(150deg,#0b4a78,#0d6f94);--b2:linear-gradient(150deg,#123a78,#1c55a3);--b3:linear-gradient(150deg,#0a5a6b,#0c7484);--b4:linear-gradient(150deg,#1c2f63,#30498c);
+--load:#050e22;--set:radial-gradient(circle at 36% 28%,#f4ff9e,#d6f23c 62%,#b5d420);--w1:#0d4a78;--w2:#040b1c;--head:Sora,Arial,sans-serif;--ring:#2fd3ee26;--num:#0a6f87}
+body{background:var(--bg);font-family:var(--body)}
+h1,h2,h3,.big,.inst h4,.inst b,.mail,.cv h4,nav .home{font-family:var(--head)}
+[data-look=pear] :is(h1,h2){letter-spacing:-.035em}
+[data-look=pear] h1{font-size:clamp(34px,4.7vw,54px)}
+.btn{font-family:var(--body)}
+.skills{background:linear-gradient(180deg,var(--bg),var(--tint))}.work{background:linear-gradient(180deg,var(--tint),var(--bg))}
+.cvband{background:var(--cvbg)}.contact{background:var(--end)}footer{background:var(--foot)}nav{background:var(--nav)}
+.inst ul li,.two li{border-color:var(--line)}.wait{background:var(--wait);border-radius:var(--rad)}.tools li{background:var(--chip)}
+.grid li{border-radius:var(--rad)}
+.inst b{color:var(--key)}.path .when{color:var(--key)}.path li::before{border-color:var(--bg)}
+.cv{--ink:#12303f;--teal:#17566b;--coral:#c4482f;color:var(--ink)}
+[data-look=pear] .cv{--ink:#0a1a3a;--teal:#0a6f87;--coral:#0a8fb0;box-shadow:0 24px 70px #0009}
+[data-look=pear] .btn.dl{background:#d6f23c;border-color:#d6f23c;color:#081530}
+section{position:relative}section>*{position:relative}
+:focus-visible{outline-color:var(--glow)}
+
+/* ---------- hero scenes ---------- */
+[data-look=pear] .hero{background:linear-gradient(180deg,#050e22 0%,#0a2450 50%,#0d5a8c 82%,#14809f 100%)}
+.hero{touch-action:pan-y}
+.scene{display:none;position:absolute;inset:0;pointer-events:none}[data-look=pear] .s-pear{display:block}
+.L{position:absolute;inset:0;will-change:transform}
+.L>svg{position:absolute;display:block;overflow:visible}
+.wave{position:absolute;left:-6%;bottom:-40px;width:224%;height:calc(clamp(130px,15vw,200px) + 40px)}
+.wave svg{width:100%;height:100%;display:block}
+.wave.a{animation:drift 34s linear infinite;--to:-25%}.wave.b{animation:drift 26s linear infinite reverse;--to:-33.333%}.wave.c{animation:drift 19s linear infinite;--to:-25%}
+@keyframes drift{to{transform:translate3d(var(--to),0,0)}}
+.shore{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(18px,2.4vw,34px);fill:var(--bg)}
+.boat{position:absolute;width:clamp(110px,13vw,190px);bottom:clamp(92px,10.5vw,142px);left:44%;animation:bob 5s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(0) rotate(-1.6deg)}to{transform:translateY(7px) rotate(1.8deg)}}
+.bird{animation:fly 26s linear infinite}.bird path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;transform-box:fill-box;transform-origin:center;animation:flap .7s ease-in-out infinite alternate}
+.bird:nth-child(2){animation-duration:33s;animation-delay:-12s}.bird:nth-child(3){animation-duration:38s;animation-delay:-25s}
+@keyframes fly{from{transform:translate(0,40px);opacity:0}8%,85%{opacity:1}to{transform:translate(900px,-50px);opacity:0}}@keyframes flap{to{transform:scaleY(.35)}}
+.tw{animation:tw 3.4s ease-in-out infinite alternate}.tw+.tw{animation-duration:4.6s;animation-delay:-2s}@keyframes tw{from{opacity:.25}to{opacity:1}}
+.glint{animation:glint 4s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes glint{from{transform:scaleX(.7)}to{transform:scaleX(1.15)}}
+.sway{animation:sway 7s ease-in-out infinite alternate;transform-origin:50% 100%}@keyframes sway{from{transform:rotate(-1.4deg)}to{transform:rotate(1.8deg)}}
+.sheet{position:absolute;width:var(--w);aspect-ratio:3/4;transform:perspective(900px) rotateX(var(--x)) rotateY(var(--y)) rotate(var(--z))}
+.sheet svg{width:100%;height:100%;display:block;animation:bob 7s ease-in-out infinite alternate;animation-delay:var(--dl,0s)}
+.bars{position:absolute;left:-5%;right:-5%;bottom:-2px;height:var(--h);display:flex;align-items:flex-end;gap:var(--gp)}
+.bars i{flex:1;height:calc(var(--v)*1%);background:var(--f);transform-origin:bottom}
+
+/* ---------- portrait in depth, then the carousel of papers ---------- */
+.sun{animation:none;margin-top:44px}
+.stage{position:relative;aspect-ratio:1;transform-style:preserve-3d;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.disc{position:absolute;inset:0;border-radius:50%;background:var(--disc);box-shadow:0 0 0 26px var(--halo),0 0 0 60px var(--halo2)}
+.cut{position:absolute;left:0;right:0;bottom:0;height:118%;overflow:hidden;border-radius:0 0 50% 50%/0 0 42.4% 42.4%;z-index:50}
+.cut img{position:absolute;left:4%;bottom:-13%;width:92%;height:auto;display:block;pointer-events:none;transform:translate3d(var(--ix,0),var(--iy,0),0) scale(1.03);transform-origin:50% 100%}
+.wheel{position:relative;height:250px;margin:22px 0 34px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.wheel:active{cursor:grabbing}
+.wheel::before{content:'';position:absolute;left:50%;top:50%;width:calc(var(--rad)*2);height:110px;transform:translate(-50%,-14px);border-radius:50%;border:2px solid var(--line);background:radial-gradient(closest-side,var(--ring),transparent)}
+.pap{position:absolute;left:50%;top:50%;width:168px;height:104px;margin:-66px 0 0 -84px;padding:0 14px;border-radius:16px;display:flex;flex-direction:column;justify-content:center;gap:7px;text-align:center;font:600 31px/1 var(--head);background:#fff;color:#17566b;box-shadow:0 8px 18px #0e2f4240;will-change:transform}
+.pap small{font:500 14px/1.2 var(--body)}
+.pap.au{color:#c4482f}.pap.last{background:#0e2f42;color:#fff;box-shadow:inset 0 0 0 2px #ffc793}
+[data-look=pear] .pap{background:#0c2650;color:#f8f8ff;box-shadow:inset 0 0 0 1.5px #2fd3ee}[data-look=pear] .pap.au{color:#d6f23c}[data-look=pear] .pap.last{background:#f8f8ff;color:#081530}
+.sun>p{z-index:120;margin-top:-6px;transition:transform .6s cubic-bezier(.2,1.5,.4,1);border-radius:var(--rad);box-shadow:0 14px 34px #0e2f4233;color:#12303f}.sun .big{color:var(--num,#c4482f);font-variant-numeric:tabular-nums}
+
+/* ---------- loader: 13 papers, 12 done ---------- */
+@property --r{syntax:'<length>';inherits:false;initial-value:0px}
+.load{display:none;position:fixed;inset:0;z-index:100;color:#fff;cursor:pointer}
+.js .load{display:block}
+.load .pane{position:absolute;inset:0;background:var(--load)}
+.load .dial{position:absolute;left:50%;top:50%;width:190px;height:190px;margin:-95px;display:grid;place-items:center;text-align:center;transition:transform .45s cubic-bezier(.6,0,.8,.3),opacity .35s}
+.load svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.load line{stroke:#ffffff30;stroke-width:9;stroke-linecap:round;transition:stroke .3s}.load line.on{stroke:var(--glow)}
+.load line.last{animation:tw .7s ease-in-out infinite alternate}
+.load strong{font:600 44px/1 var(--head);display:block;font-variant-numeric:tabular-nums}.load span{font-size:15px;color:#dbe7eb}
+.load.out .dial{transform:scale(1.5);opacity:0}
+.load.out .pane{-webkit-mask:radial-gradient(circle at var(--cx) var(--cy),transparent var(--r),#000 calc(var(--r) + 1px));mask:radial-gradient(circle at var(--cx) var(--cy),transparent var(--r),#000 calc(var(--r) + 1px));animation:iris 1s cubic-bezier(.7,0,.25,1) forwards}
+@keyframes iris{to{--r:150vmax}}
+.load .pane i{display:none}
+
+/* ---------- entrance reveals ---------- */
+.ch,.wd{display:inline-block}.nb{display:inline-block;white-space:nowrap}
+h1{perspective:700px}.ch{transform-origin:50% 100%;transition:transform .5s cubic-bezier(.2,1.6,.4,1)}
+.fx .ch{opacity:0}.fx.go .ch{animation:chin .9s cubic-bezier(.2,.9,.25,1.15) calc(var(--i)*32ms) both}
+@keyframes chin{from{opacity:0;transform:translateY(70%) rotateX(-95deg)}to{opacity:1}}
+.fx .hero :is(.lead,.lead~p,.btns){opacity:0;translate:0 34px}
+.fx.go .hero :is(.lead,.lead~p,.btns){opacity:1;translate:0;transition:opacity .8s .45s,translate .9s cubic-bezier(.2,.8,.2,1) .45s}
+.fx.go .hero .lead~p{transition-delay:.55s}.fx.go .hero .btns{transition-delay:.65s}
+.fx .sun{opacity:0;translate:0 110px;scale:.8}.fx.go .sun{opacity:1;translate:0;scale:1;transition:opacity .6s .1s,translate 1.3s cubic-bezier(.2,.9,.2,1) .1s,scale 1.3s cubic-bezier(.2,.9,.2,1) .1s}
+.wm{display:inline-block;overflow:hidden;padding-bottom:.16em;margin-bottom:-.16em;vertical-align:top}
+.fx .rise .wd{transform:translateY(115%) rotate(7deg)}.fx .rise.in .wd{transform:none;transition:transform .85s cubic-bezier(.2,.85,.2,1) calc(var(--i)*60ms)}
+.two,.job,.tools{perspective:1300px}
+.fx .rv{opacity:0;translate:0 70px;scale:.94;transform-origin:50% 100%}
+.fx .rv.in{opacity:1;translate:0;scale:1;transition:opacity .6s var(--d),translate .95s cubic-bezier(.2,.85,.2,1) var(--d),scale .95s cubic-bezier(.2,.85,.2,1) var(--d),transform .5s cubic-bezier(.2,1.5,.4,1)}
+
+/* ---------- 3D tilt with light ---------- */
+.tilt{--tx:0deg;--ty:0deg;transform:perspective(900px) rotateX(var(--tx)) rotateY(var(--ty)) scale(var(--sc,1));transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,1.5,.4,1)}
+.fx .tilt.held{--sc:1.025;transition:transform .12s linear}
+.fx .tilt.rv:not(.in){transform:perspective(900px) rotateX(-32deg)}
+.grid li{position:relative;padding-top:128px;box-shadow:0 12px 26px #0e2f421f}
+.grid li::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(260px circle at var(--gx,50%) var(--gy,50%),#ffffff4d,transparent)}
+.grid li.held::after{opacity:1}
+.tilt>*{transition:transform .5s cubic-bezier(.2,1.4,.4,1)}.grid .held h3{transform:translateZ(38px)}.grid .held p{transform:translateZ(22px)}.grid .held .ic{transform:translateZ(40px)}
+.ic{position:absolute;left:20px;top:20px;width:92px;height:92px;overflow:visible;fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.ic .f{fill:#ffffff2b;stroke:none}.ic .g{stroke:var(--glow)}.ic *{transform-box:fill-box}
+
+.on .lens{animation:lens 1.3s ease-in-out}@keyframes lens{30%{transform:translate(-22px,-20px)}65%{transform:translate(6px,-26px)}}
+.on .flag{transform-origin:0 50%;animation:flag 1s ease-in-out}@keyframes flag{25%{transform:skewY(-12deg) scaleX(.9)}60%{transform:skewY(9deg) scaleX(1.06)}}
+.on .bar{transform-origin:50% 100%;animation:bar .9s cubic-bezier(.2,1.4,.4,1) backwards}.on .bar:nth-of-type(2){animation-delay:.12s}.on .bar:nth-of-type(3){animation-delay:.24s}@keyframes bar{from{transform:scaleY(0)}}
+.dr{stroke-dasharray:1;stroke-dashoffset:0}.on .dr{animation:dr .9s ease-out .15s backwards}@keyframes dr{from{stroke-dashoffset:1}}
+
+/* ---------- path and papers ---------- */
+.path::before{background:var(--line)}
+.path .trk{position:absolute;top:13px;left:0;right:0;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3),var(--c4));transform:scaleX(var(--p,1));transform-origin:0 0;padding:0!important}
+.path .trk::before{display:none}
+.fx .path li:not(.trk)::before{transform:scale(0);transition:transform .7s cubic-bezier(.2,1.9,.4,1) .15s}.fx .path li.lit::before{transform:none}
+.path li:not(.trk):hover::before,.path li.held::before{box-shadow:0 0 0 2px var(--c),0 0 0 10px var(--ring)}
+.inst>li{border:0;position:relative;padding:22px 20px 12px;border-radius:var(--rad);background:var(--bg);box-shadow:0 0 0 1px var(--line),0 14px 30px #0e2f4212}
+.inst>li::before{content:'';position:absolute;left:20px;right:20px;top:-3px;height:6px;border-radius:3px;background:var(--c)}
+.inst .held ul{transform:translateZ(26px)}.inst .held h4{transform:translateZ(34px)}.inst ul li{perspective:300px}
+.inst b{display:inline-block;transition:color .3s}.inst li.spin b{animation:spin .75s cubic-bezier(.3,.7,.2,1)}@keyframes spin{from{transform:rotateX(0)}to{transform:rotateX(360deg)}}
+.inst ul li{transition:padding .35s cubic-bezier(.2,1.4,.4,1)}.inst ul li.spin{padding-left:8px}
+.wait b{display:inline-block;animation:soft 1s ease-in-out infinite alternate}
+
+@keyframes soft{from{opacity:.6}}
+
+/* ---------- hovers and presses ---------- */
+.btn{position:relative;overflow:hidden;isolation:isolate;translate:var(--mx,0) var(--my,0);transition:transform .3s cubic-bezier(.2,1.6,.4,1),translate .35s cubic-bezier(.2,1.2,.4,1),color .3s,border-color .3s}
+.btn::before{content:'';position:absolute;z-index:-1;left:var(--bx,50%);top:var(--by,50%);width:520px;height:520px;margin:-260px;border-radius:50%;background:var(--fill,var(--glow));transform:scale(0);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.hero .btn,.contact .btn{--fill:#fff}.btn.main,.btn.dl{--fill:var(--glow)!important}
+.btn:is(:hover,.held)::before{transform:scale(1)}.btn:is(:hover,.held){transform:translateY(-3px);color:#12303f}.btn:active{transform:scale(.94)}
+.btn.main{color:#12303f}.btn.dl:hover{border-color:var(--glow)}
+.btn.ok{animation:ok .6s}@keyframes ok{35%{transform:scale(1.09) rotate(-2deg)}70%{transform:scale(.98) rotate(1deg)}}
+nav a:not(.home){perspective:260px}
+.rl{display:inline-block;position:relative;transform-style:preserve-3d;transform:translateZ(-.8em);transition:transform .5s cubic-bezier(.3,.9,.3,1)}
+.rl::before,.rl::after{content:attr(data-t);display:block;backface-visibility:hidden;transform:translateZ(.8em)}
+.rl::after{position:absolute;inset:0;color:var(--glow);transform:rotateX(-90deg) translateZ(.8em)}
+nav a:is(:hover,.held) .rl{transform:translateZ(-.8em) rotateX(90deg)}
+nav a::after{background:var(--glow)}
+.bar1{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--glow);transform:scaleX(var(--s,0));transform-origin:0 0}
+.tools li{transition:transform .45s cubic-bezier(.2,1.8,.4,1),box-shadow .3s;cursor:default}.tools li:hover{transform:translateY(-7px) rotate(-2deg) scale(1.06);box-shadow:0 12px 20px #0e2f4226}
+.tools li.pop{animation:pop .8s cubic-bezier(.2,.8,.3,1)}@keyframes pop{40%{transform:translateY(-26px) rotateY(180deg)}to{transform:rotateY(360deg)}}
+.job li,.two li{transition:transform .4s cubic-bezier(.2,1.4,.4,1)}.job li:is(:hover,.held),.two li:is(:hover,.held){transform:translateX(10px)}
+.job li::before{display:none}.job li svg{position:absolute;left:0;top:3px;width:21px;height:21px;fill:none;stroke:var(--hot);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.fx .job li path{stroke-dasharray:1;stroke-dashoffset:1}.fx .job li.in path{stroke-dashoffset:0;transition:stroke-dashoffset .6s calc(var(--d) + .35s)}
+.job li:is(:hover,.held) path{animation:dr .5s}
+.two li{position:relative}.two li::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--hot);transform:scaleX(0);transform-origin:0 0;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.two li:is(:hover,.held)::after{transform:scaleX(1)}
+.mail{transition:text-underline-offset .3s}.mail:hover{text-underline-offset:10px}
+footer a{display:inline-block;transition:transform .3s}footer a:hover{transform:translateY(-4px)}
+
+/* ---------- depth behind the sections, CV sheet, closing scene ---------- */
+.rings{position:absolute!important;border-radius:50%;width:var(--w);aspect-ratio:1;border:2px solid var(--ring);pointer-events:none}
+.rings::before,.rings::after{content:'';position:absolute;border-radius:50%;inset:13%;border:2px solid var(--ring)}.rings::after{inset:27%;background:var(--ring);border:0}
+section{overflow:clip}#path{overflow:visible}
+.desk{perspective:1500px}.cv{transform-origin:50% 0;transform:rotateX(calc(var(--k,0)*-16deg)) scale(calc(1 - var(--k,0)*.08))}
+.contact{padding-bottom:clamp(170px,19vw,270px)}
+.contact>:not(.close){z-index:2}
+.close{position:absolute!important;inset:0;pointer-events:none;overflow:hidden}
+.close .ball{position:absolute;right:9%;bottom:0;width:clamp(170px,24vw,330px);aspect-ratio:1;border-radius:50%;background:var(--set);will-change:transform}
+.close .wave{bottom:-30px;height:clamp(110px,13vw,180px)}.close .wave path{fill:var(--w1)}.close .wave.c path{fill:var(--foot)}
+
+/* ---------- cursor and click effects ---------- */
+.cur{position:fixed;left:0;top:0;z-index:90;pointer-events:none;opacity:0;transition:opacity .3s;color:var(--hot)}
+.cur.show{opacity:1}.cur.lite{color:var(--glow)}
+.cur i{position:absolute;left:0;top:0;border-radius:50%;will-change:transform}
+.cur .o{width:38px;height:38px;margin:-19px}.cur .o::before{content:'';position:absolute;inset:0;border-radius:inherit;border:2px solid currentColor;transition:transform .35s cubic-bezier(.2,1.6,.4,1),background .3s,border-radius .3s}
+.cur.big .o::before{transform:scale(1.7);background:color-mix(in srgb,currentColor 18%,transparent)}.cur.down .o::before{transform:scale(.65)}
+.cur .t{width:8px;height:8px;margin:-4px;background:currentColor}
+.pt{position:fixed;left:0;top:0;z-index:95;pointer-events:none}
+.pt svg{display:block;overflow:visible}
+
+@media(max-width:980px){.wave{width:320%}}
+@media(max-width:680px){
+[data-look=pear] .hero{background:linear-gradient(180deg,#050e22 0%,#0a2450 55%,#0d5a8c 85%,#14809f 100%)}
+.wave{width:480%}.top{gap:44px;padding-bottom:190px}.sun{margin-top:36px}.boat{left:7%;bottom:112px}.close .ball{width:135px;right:7%}.contact{padding-bottom:220px}
+.clouds{top:44%!important;height:56%!important}.birds{left:0!important;top:44%!important}.stars{top:43%!important;height:57%!important}.sheet.s1{left:-9%!important;top:45%!important}.sheet.s2{top:74%!important}.sheet.s3{right:-5%!important;top:42%!important}.sheet.s4{left:-6%!important;bottom:20px!important}
+.path .trk{top:6px;bottom:20px;left:13px;right:auto;width:6px;height:auto;background:linear-gradient(var(--c1),var(--c2),var(--c3),var(--c4));transform:scaleY(var(--p,1))}
+.path::before{background:var(--line)}
+.pap{width:86px;height:66px;margin:-41px 0 0 -43px;padding:0;font-size:26px}.pap small{display:none}.wheel{height:190px;margin:10px 0 22px}.inst{gap:30px}
+.grid li{padding-top:120px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .load,.cur{display:none}}
+
+/* ---------- 12 of 13 ring ---------- */
+.sun>.score{gap:16px;padding:12px 22px 12px 14px;max-width:330px;margin-top:-26px}
+.score .dial{position:relative;width:92px;height:92px;flex:none;display:grid;place-items:center}
+.score svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.score path{fill:none;stroke:#d9e2ee;stroke-width:9;transition:stroke .35s}
+.score path.on{stroke:#0a8fb0}.score path.last{stroke:#a9c41a;stroke-dasharray:3 3;animation:soft 1s ease-in-out infinite alternate}.score path.last.on{stroke:#a9c41a;stroke-dasharray:none;animation:none}
+.sun .score .big{font-size:34px;line-height:1}.score strong{display:block;font:600 18px/1.2 var(--head);margin-bottom:3px}
+
+/* ---------- EY Forage story ---------- */
+.ey{padding-top:0}
+.ey .soft{max-width:62ch}.ey h2{margin-bottom:14px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:34px 0 26px;counter-reset:f}
+.flow li{position:relative;border-radius:var(--rad);background:var(--chip);padding:24px 22px 26px;box-shadow:inset 0 0 0 1px var(--line)}
+.flow .ic{position:static;display:block;width:64px;height:64px;margin-bottom:18px}
+.flow h3{font-size:19px;color:#fff}.flow p{margin-top:8px;color:var(--soft);font-size:16px}
+.flow .held .ic{transform:translateZ(46px)}.flow .held h3{transform:translateZ(32px)}.flow .held p{transform:translateZ(18px)}
+.flow li:not(:last-child)::before{content:'';position:absolute;right:-19px;top:52px;width:20px;height:4px;background:var(--glow)}
+.learn{border-radius:var(--rad);background:#d6f23c;color:#081530;padding:22px 26px;font-size:18px}.learn b{font-family:var(--head);font-weight:600}
+
+/* ---------- recruiter quick view ---------- */
+#quick{border:0;padding:0;margin:auto;width:min(680px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border-radius:24px;background:#f8f8ff;color:#0a1a3a;overflow:auto;box-shadow:0 30px 90px #000a}
+#quick::backdrop{background:#050e22d9}
+#quick[open]{animation:qv .7s cubic-bezier(.2,.9,.2,1.05)}#quick[open]::backdrop{animation:fade .4s}
+@keyframes qv{from{opacity:0;transform:perspective(1100px) translateY(80px) rotateX(-38deg) scale(.86)}}@keyframes fade{from{opacity:0}}
+.qh{display:flex;align-items:center;gap:16px;background:#0a2450;color:#fff;padding:16px 20px}
+.qh .qp{width:72px;height:72px;flex:none;border-radius:50%;background:radial-gradient(circle at 36% 28%,#f4ff9e,#d6f23c 62%,#b5d420);overflow:hidden}.qh img{display:block;width:90%;margin:6% auto 0;height:auto}
+.qh h2{font-size:24px;margin:0 0 3px}.qh p{line-height:1.35;font-size:16px}.qh>div:nth-child(2){flex:1}
+.qx{align-self:flex-start;width:44px;height:44px;flex:none;border:0;border-radius:50%;background:#ffffff1f;color:#fff;cursor:pointer;display:grid;place-items:center;transition:transform .4s cubic-bezier(.2,1.6,.4,1)}.qx:hover{transform:rotate(90deg)}.qx svg{width:18px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+#quick dl{display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin:0;padding:10px 22px 4px}
+#quick dl div{padding:11px 0;border-bottom:1px solid #d9e2ee}#quick dt{color:#4b5d80;font-size:14px;line-height:1.3}#quick dd{margin:2px 0 0;font-weight:600;font-size:16px;line-height:1.35}
+.qf{padding:14px 22px 20px}.qf>a{color:#0a1a3a;font-weight:600;overflow-wrap:anywhere}
+.qf .btns{margin-top:12px;gap:10px}.qf .btn{border-color:#0a1a3a;color:#0a1a3a;--fill:#d6f23c;padding:0 18px;min-height:46px}.qf .btn.main{background:#d6f23c;border-color:#d6f23c;--fill:#2fd3ee!important}
+@media(max-width:980px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow li::before{display:none}}
+@media(max-width:560px){.flow{grid-template-columns:minmax(0,1fr);gap:14px}.flow li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 16px;padding:18px}.flow .ic{grid-row:1/3;margin:0}
+.sun{width:min(76vw,300px)}.sun .stage{width:88%;margin:auto}
+.hero .btns{display:grid;grid-template-columns:1fr 1fr}.hero .btn{justify-content:center;padding:0 10px}
+.qh{padding:12px 14px;gap:12px}.qh .qp{width:56px;height:56px}.qh h2{font-size:20px}.qh p{font-size:15px}#quick dl{gap:0 16px;padding:4px 16px 0}#quick dl div{padding:8px 0}#quick dd{font-size:15px}.qf{padding:10px 16px 16px}.qf .btns{display:grid;grid-template-columns:1.2fr 1.1fr 1fr;gap:7px;margin-top:8px}.qf .btn{justify-content:center;padding:0 4px;font-size:14px;min-height:44px;white-space:nowrap}.qh h2{letter-spacing:-.04em}}
+
+@media(min-width:981px){.hero .btns{gap:10px}.hero .btn{padding:0 18px}}
+@media(max-width:380px){.qh{padding:9px 12px}.qh h2{font-size:18px}#quick dl div{padding:6px 0}#quick dd{font-size:14px}#quick dt{font-size:13px}.qf{padding:8px 16px 12px}}
+
+/* EY Forage: how it worked */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin:32px 0 44px}
+.how li{position:relative;padding-top:34px}.how li::before{content:'';position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;background:var(--key);transition:transform .4s cubic-bezier(.2,1.8,.4,1),background .3s}
+.how li:last-child::before{background:var(--hot)}.how li:is(:hover,.held)::before{transform:scale(1.4)}
+.how li:not(:last-child)::after{content:'';position:absolute;left:28px;right:-16px;top:7px;height:4px;border-radius:2px;background:var(--line)}
+.how b{display:block;font:600 19px/1.25 var(--head)}.how span{display:block;margin-top:5px;color:var(--soft);font-size:16px}
+.sub+.flow{margin-top:18px}
+@media(max-width:560px){.how{grid-template-columns:minmax(0,1fr);gap:20px;margin:26px 0 34px}.how li{padding:0 0 0 36px}.how li::before{top:3px}.how li:not(:last-child)::after{left:7px;right:auto;top:28px;bottom:-16px;width:4px;height:auto}}
+
+/* ---------- certificates ---------- */
+.certs{padding-top:0}.certs .grid li{background:linear-gradient(155deg,#16407a,#0d2a56);box-shadow:inset 0 0 0 1px var(--line),0 12px 26px #0003;display:flex;flex-direction:column}
+.certs .grid li::before{content:'';position:absolute;inset:8px;border:1px solid #ffffff24;border-radius:15px;pointer-events:none}
+.certs .btn{align-self:flex-start;margin-top:auto;min-height:44px;padding:0 18px;font-size:15px;border-color:var(--glow);color:var(--glow);top:10px}
+.lang{grid-template-columns:minmax(0,1fr)}.lang ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+@media(max-width:680px){.lang ul{grid-template-columns:minmax(0,1fr)}}
+</style><script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches){document.documentElement.classList.add("js");setTimeout(()=>{if(!window.siteEnter)document.documentElement.classList.remove("js")},5000)}</script></head><body>
+<div class="load" aria-hidden="true"><div class="pane"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i></div><div class="dial"><svg viewBox="-95 -95 190 190"><line x1="74" x2="88" transform="rotate(0.00)"/><line x1="74" x2="88" transform="rotate(27.69)"/><line x1="74" x2="88" transform="rotate(55.38)"/><line x1="74" x2="88" transform="rotate(83.08)"/><line x1="74" x2="88" transform="rotate(110.77)"/><line x1="74" x2="88" transform="rotate(138.46)"/><line x1="74" x2="88" transform="rotate(166.15)"/><line x1="74" x2="88" transform="rotate(193.85)"/><line x1="74" x2="88" transform="rotate(221.54)"/><line x1="74" x2="88" transform="rotate(249.23)"/><line x1="74" x2="88" transform="rotate(276.92)"/><line x1="74" x2="88" transform="rotate(304.62)"/><line x1="74" x2="88" transform="rotate(332.31)" class=last/></svg><div><strong>0</strong><span>of 13 papers</span></div></div></div><div class="cur" aria-hidden="true"><i class="o"></i><i class="t"></i><i class="t"></i><i class="t"></i><i class="t"></i><i class="t"></i></div>
+<nav aria-label="Main"><a class="home" href="#top">Mohammed Shamil P</a><a href="#path" aria-label="My path"><span class="rl" data-t="My path"></span></a><a href="#skills" aria-label="Skills"><span class="rl" data-t="Skills"></span></a><a href="#work" aria-label="Work"><span class="rl" data-t="Work"></span></a><a href="#cv" aria-label="CV"><span class="rl" data-t="CV"></span></a><a href="#contact" aria-label="Contact"><span class="rl" data-t="Contact"></span></a><span class="bar1" aria-hidden="true"></span></nav>
 <div class="hero" id="top">
+<div class="scene s-pear" data-for="pear" aria-hidden="true"><div class="L" data-d="5" data-s="0.46"><svg class="stars" style="inset:0;width:100%;height:100%" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" fill="#eef6ee"><g class="tw"><circle cx="811" cy="245" r="1.2"/><circle cx="184" cy="34" r="1.2"/><circle cx="822" cy="281" r="1.6"/><circle cx="1065" cy="274" r="1.6"/><circle cx="439" cy="13" r="2.2"/><circle cx="762" cy="44" r="2.2"/><circle cx="794" cy="259" r="1.2"/><circle cx="969" cy="143" r="1.2"/><circle cx="1121" cy="430" r="1.6"/><circle cx="1172" cy="360" r="1.6"/><circle cx="1041" cy="99" r="1.6"/><circle cx="867" cy="306" r="1.6"/><circle cx="882" cy="231" r="1.2"/><circle cx="88" cy="41" r="1.2"/><circle cx="947" cy="320" r="1.6"/><circle cx="1062" cy="273" r="2.2"/><circle cx="965" cy="358" r="1.6"/><circle cx="400" cy="34" r="1.6"/><circle cx="1295" cy="225" r="1.6"/><circle cx="892" cy="382" r="2.2"/><circle cx="1143" cy="101" r="1.6"/><circle cx="1192" cy="315" r="1.2"/></g><g class="tw"><circle cx="940" cy="13" r="1"/><circle cx="1382" cy="167" r="1"/><circle cx="658" cy="78" r="2.6"/><circle cx="840" cy="317" r="2.6"/><circle cx="1265" cy="98" r="1.5"/><circle cx="598" cy="69" r="1.5"/><circle cx="781" cy="306" r="1"/><circle cx="1170" cy="49" r="1.5"/><circle cx="425" cy="58" r="1"/><circle cx="127" cy="28" r="2.6"/><circle cx="1386" cy="76" r="2.6"/><circle cx="1004" cy="298" r="1"/><circle cx="658" cy="18" r="1"/><circle cx="1083" cy="149" r="1.5"/><circle cx="1334" cy="102" r="1.5"/><circle cx="898" cy="210" r="1.5"/><circle cx="862" cy="227" r="1"/><circle cx="1325" cy="219" r="1"/><circle cx="1021" cy="96" r="1"/><circle cx="1076" cy="106" r="1"/><circle cx="854" cy="133" r="1"/><circle cx="665" cy="26" r="1.5"/><circle cx="1157" cy="59" r="2.6"/><circle cx="825" cy="334" r="2.6"/></g></svg></div><div class="L" data-d="11" data-s="0.32" data-b><svg style="left:-5%;bottom:110px;width:110%;height:clamp(120px,17vw,230px)" viewBox="0 0 1440 220" preserveAspectRatio="none"><path fill="#0e4a7c" d="M0 220V120Q120 40 260 96T520 70Q640 10 780 88T1080 60Q1210 20 1440 104V220Z"/></svg></div><div class="L" data-d="20" data-s="0.22" data-b><svg style="left:-5%;bottom:88px;width:110%;min-width:1100px;height:170px" viewBox="0 0 1440 170" preserveAspectRatio="xMidYMax slice"><g transform="translate(90 54) scale(0.3 0.3)" fill="#0a2c57"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g><g transform="translate(150 34) scale(-0.36 0.36)" fill="#0a2c57"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g><g transform="translate(420 62) scale(0.27 0.27)" fill="#0a2c57"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g><g transform="translate(690 48) scale(-0.31 0.31)" fill="#0a2c57"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g><g transform="translate(742 66) scale(0.25 0.25)" fill="#0a2c57"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g><g transform="translate(1010 56) scale(0.29 0.29)" fill="#0a2c57"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g><g transform="translate(1300 30) scale(-0.37 0.37)" fill="#0a2c57"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g><g transform="translate(1370 58) scale(0.28 0.28)" fill="#0a2c57"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g><path fill="#0a2c57" d="M0 170V136Q200 118 420 134T860 130T1440 132V170Z"/></svg></div><div class="L" data-d="26" data-s="0.16" data-b><div class="wave b"><svg viewBox="0 0 2880 240" preserveAspectRatio="none"><path fill="#0f6d99" d="M0 95Q240 60 480 95T960 95T1440 95T1920 95T2400 95T2880 95V240H0Z"/></svg></div><svg style="left:0;bottom:0;width:100%;height:130px" viewBox="0 0 1440 130" preserveAspectRatio="xMaxYMid slice"><rect class="glint" x="945.0" y="14" width="210" height="5" rx="2.5" fill="#d6f23c" opacity="0.55" style="animation-delay:-0.7s"/><rect class="glint" x="991.0" y="34" width="150" height="5" rx="2.5" fill="#d6f23c" opacity="0.45" style="animation-delay:-1.7s"/><rect class="glint" x="943.0" y="56" width="190" height="5" rx="2.5" fill="#d6f23c" opacity="0.38" style="animation-delay:-2.8s"/><rect class="glint" x="1005.0" y="80" width="110" height="5" rx="2.5" fill="#d6f23c" opacity="0.3" style="animation-delay:-4.0s"/><rect class="glint" x="969.0" y="106" width="150" height="5" rx="2.5" fill="#d6f23c" opacity="0.22" style="animation-delay:-5.3s"/></svg><svg class="boat" viewBox="0 0 224 70"><path fill="#123a6b" d="M42 48Q44 14 82 11H140Q170 13 174 48Z"/><path d="M62 47V24" stroke="#0a2347" stroke-width="2"/><path d="M75 47V15" stroke="#0a2347" stroke-width="2"/><path d="M88 47V15" stroke="#0a2347" stroke-width="2"/><path d="M101 47V15" stroke="#0a2347" stroke-width="2"/><path d="M114 47V15" stroke="#0a2347" stroke-width="2"/><path d="M127 47V15" stroke="#0a2347" stroke-width="2"/><path d="M140 47V15" stroke="#0a2347" stroke-width="2"/><path d="M153 47V24" stroke="#0a2347" stroke-width="2"/><path fill="#d6f23c" d="M84 26H104V42H84ZM114 26H134V42H114Z"/><path fill="#050e22" d="M0 32Q14 46 34 47H172Q202 45 224 20Q212 66 172 68H42Q12 66 0 32Z"/></svg></div><div class="L" data-d="52" data-s="0.04" data-b><div class="wave c"><svg viewBox="0 0 2880 240" preserveAspectRatio="none"><path fill="#0a2f5c" d="M0 132Q180 112 360 132T720 132T1080 132T1440 132T1800 132T2160 132T2520 132T2880 132V240H0Z"/></svg></div><svg style="right:-60px;bottom:-30px;width:clamp(210px,27vw,400px);height:auto" viewBox="0 0 300 420"><g transform="translate(150 96) scale(-1.05 1.05)" fill="#050e22"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g></svg><svg style="left:-90px;bottom:-60px;width:clamp(170px,19vw,280px);height:auto" viewBox="0 0 300 420"><g transform="translate(120 150) scale(0.9 0.9)" fill="#050e22"><g class="sway"><path d="M-5 0Q10 130 -34 330H-14Q24 130 6 0Z"/><path transform="rotate(-8) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(24) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-42) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="rotate(-78) scale(0.85)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-6) scale(1)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(28) scale(0.92)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(-40) scale(0.95)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><path transform="scale(-1 1) rotate(60) scale(0.7)" d="M0 0Q46 -44 112 6Q100 4 92 12Q84 0 74 6Q64 -8 54 0Q40 -12 0 0Z"/><circle cx="-7" cy="8" r="9"/><circle cx="8" cy="10" r="8"/></g></g></svg></div></div>
 <div class="top"><div><h1>Mohammed Shamil&nbsp;P</h1>
 <p class="lead">ACCA finalist and B.Com graduate, looking for a trainee or junior role in audit, assurance or accounting.</p>
 <p>Calicut, Kerala. Open to relocate, available to join immediately.</p>
-<div class="btns"><a class="btn main" href="#contact">Contact me</a><a class="btn" href="#cv">Read my CV</a><a class="btn" href="https://www.linkedin.com/in/shamil-palathingal-7b41382a3/" target="_blank" rel="noopener">LinkedIn</a></div></div>
-<div class="sun"><div class="face"><img src="photo.webp" width="366" height="472" alt="Portrait of Mohammed Shamil P in a dark suit and glasses"></div><p><span class="big">12 of 13</span> ACCA papers completed, final result awaited</p></div></div>
-<svg class="sea" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="a"><stop stop-color="#1d5a6e"/><stop offset=".6" stop-color="#a87470"/><stop offset="1" stop-color="#f2a27a"/></linearGradient><linearGradient id="b"><stop stop-color="#123f52"/><stop offset=".6" stop-color="#3a6470"/><stop offset="1" stop-color="#c97a66"/></linearGradient><linearGradient id="c"><stop stop-color="#0c2a3b"/><stop offset="1" stop-color="#2f7180"/></linearGradient></defs>
-<path fill="url(#a)" d="M0 55Q180 20 360 55T720 55T1080 55T1440 55V200H0Z"/><path fill="url(#b)" d="M0 95Q240 60 480 95T960 95T1440 95V200H0Z"/><path fill="url(#c)" d="M0 132Q360 166 720 132T1440 132V200H0Z"/><path fill="#fff" d="M0 176Q360 196 720 176T1440 176V200H0Z"/></svg>
+<div class="btns"><button class="btn main" id="qopen" type="button">Recruiter view</button><a class="btn" href="#contact">Contact me</a><a class="btn" href="#cv">Read my CV</a><a class="btn" href="https://www.linkedin.com/in/shamil-palathingal-7b41382a3/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="sun"><div class="stage"><div class="disc"></div><div class="cut"><img src="photo.webp" width="366" height="472" alt="Portrait of Mohammed Shamil P in a dark suit and glasses" draggable="false"></div></div><p class="score" data-done="12"><span class="dial"><svg viewBox="-46 -46 92 92" aria-hidden="true"><path class=on d="M38.95 2.04A39 39 0 0 1 35.43 16.29"/><path class=on d="M33.54 19.91A39 39 0 0 1 23.80 30.89"/><path class=on d="M20.44 33.21A39 39 0 0 1 6.72 38.42"/><path class=on d="M2.67 38.91A39 39 0 0 1 -11.90 37.14"/><path class=on d="M-15.72 35.69A39 39 0 0 1 -27.80 27.35"/><path class=on d="M-30.51 24.30A39 39 0 0 1 -37.33 11.30"/><path class=on d="M-38.30 7.34A39 39 0 0 1 -38.30 -7.34"/><path class=on d="M-37.33 -11.30A39 39 0 0 1 -30.51 -24.30"/><path class=on d="M-27.80 -27.35A39 39 0 0 1 -15.72 -35.69"/><path class=on d="M-11.90 -37.14A39 39 0 0 1 2.67 -38.91"/><path class=on d="M6.72 -38.42A39 39 0 0 1 20.44 -33.21"/><path class=on d="M23.80 -30.89A39 39 0 0 1 33.54 -19.91"/><path class=last d="M35.43 -16.29A39 39 0 0 1 38.95 -2.04"/></svg><span class="big">12</span></span><span><strong>of 13 ACCA papers</strong>completed, final result awaited</span></p></div></div>
+<svg class="shore" viewBox="0 0 1440 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12Q360 36 720 12T1440 12V34H0Z"/></svg>
 </div>
 <main>
-<section class="band" id="path"><h2>My path so far</h2><ol class="path">
-<li style="--c:#17566b"><p class="when">2021 to 2024</p><h3>B.Com, Computer Application</h3><p class="soft">Regular degree at PMST College, Calicut University. A solid base in accounting and financial reporting.</p></li>
-<li style="--c:#8a6a70"><p class="when">June to November 2024</p><h3>Junior Accountant</h3><p class="soft">PA Fruits. Daily books, invoices, receivables and reconciliations.</p></li>
-<li style="--c:#d9704f"><p class="when">June 2024 to present</p><h3>ACCA finalist</h3><p class="soft">Since December 2024, focused on finishing my remaining papers. The last one, SBL, is written.</p></li>
-<li style="--c:#f5ae78"><p class="when">Next</p><h3>An audit team</h3><p class="soft">A trainee or junior role where I can apply what I know and keep growing.</p></li></ol><div class="acca"><h3>My ACCA journey</h3><p class="soft">Where I studied for my papers. The two audit papers are in coral.</p><ol class="inst"><li style="--c:#17566b"><h4>Xylem Learning</h4><p class="soft">Three papers, Calicut</p><ul><li><b>FR</b><span>Financial Reporting</span></li><li><b>FM</b><span>Financial Management</span></li><li class=au><b>AA</b><span>Audit and Assurance</span></li></ul></li><li style="--c:#8a6a70"><h4>Instil Commerce Hub</h4><p class="soft">Four papers</p><ul><li><b>PM</b><span>Performance Management</span></li><li><b>SBR</b><span>Strategic Business Reporting</span></li><li><b>AFM</b><span>Advanced Financial Management</span></li><li class=au><b>AAA</b><span>Advanced Audit and Assurance</span></li></ul></li><li style="--c:#d9704f"><h4>Mishal Commerce Hub</h4><p class="soft">One paper, result awaited</p><ul><li><b>SBL</b><span>Strategic Business Leader</span></li></ul></li></ol><p class="wait"><b>Now</b> Waiting for my SBL result, the last of my 13 papers.</p></div></section>
-<section class="band skills" id="skills"><h2>What I bring to an audit team</h2><ul class="grid">
-<li style="--b:linear-gradient(150deg,#0e2f42,#17566b)"><h3>Audit and assurance</h3><p>Audit planning, sampling, documentation and analytical review, learned through ACCA and EY Forage.</p></li>
-<li style="--b:linear-gradient(150deg,#17566b,#28707f)"><h3>Risk and fraud</h3><p>Risk assessment, internal controls and spotting red flags for error or fraud, learned through ACCA.</p></li>
-<li style="--b:linear-gradient(150deg,#5d5464,#8d5a5f)"><h3>Financial reporting</h3><p>Working knowledge of IFRS and IAS, preparing and interpreting basic financial information.</p></li>
-<li style="--b:linear-gradient(150deg,#9a4c48,#bd4a33)"><h3>Accounting</h3><p>Bookkeeping, ledgers, and bank, supplier and customer reconciliations, done hands-on at PA Fruits.</p></li></ul>
+<section class="band" id="path"><h2>My path so far</h2><ol class="path"><li class="trk" aria-hidden="true"></li>
+<li style="--c:var(--c1)"><p class="when">2021 to 2024</p><h3>B.Com, Computer Application</h3><p class="soft">Regular degree at PMST College, Calicut University. A solid base in accounting and financial reporting.</p></li>
+<li style="--c:var(--c2)"><p class="when">June to November 2024</p><h3>Junior Accountant</h3><p class="soft">PA Fruits. Daily books, invoices, receivables and reconciliations.</p></li>
+<li style="--c:var(--c3)"><p class="when">June 2024 to present</p><h3>ACCA finalist</h3><p class="soft">Since December 2024, focused on finishing my remaining papers. The last one, SBL, is written.</p></li>
+<li style="--c:var(--c4)"><p class="when">Next</p><h3>An audit team</h3><p class="soft">A trainee or junior role where I can apply what I know and keep growing.</p></li></ol><div class="acca"><h3>My ACCA journey</h3><p class="soft">Where I studied for my papers. The two audit papers are in neon pear.</p><div class="wheel" aria-hidden="true"><span class="pap">FR<small>Financial Reporting</small></span><span class="pap">FM<small>Financial Management</small></span><span class="pap au">AA<small>Audit and Assurance</small></span><span class="pap">PM<small>Performance Management</small></span><span class="pap">SBR<small>Strategic Business Reporting</small></span><span class="pap">AFM<small>Advanced Financial Management</small></span><span class="pap au">AAA<small>Advanced Audit and Assurance</small></span><span class="pap last">SBL<small>Strategic Business Leader</small></span></div><ol class="inst"><li style="--c:var(--c1)"><h4>Xylem Learning</h4><p class="soft">Three papers, Calicut</p><ul><li><b>FR</b><span>Financial Reporting</span></li><li><b>FM</b><span>Financial Management</span></li><li class=au><b>AA</b><span>Audit and Assurance</span></li></ul></li><li style="--c:var(--c2)"><h4>Instil Commerce Hub</h4><p class="soft">Four papers</p><ul><li><b>PM</b><span>Performance Management</span></li><li><b>SBR</b><span>Strategic Business Reporting</span></li><li><b>AFM</b><span>Advanced Financial Management</span></li><li class=au><b>AAA</b><span>Advanced Audit and Assurance</span></li></ul></li><li style="--c:var(--c3)"><h4>Mishal Commerce Hub</h4><p class="soft">One paper, result awaited</p><ul><li><b>SBL</b><span>Strategic Business Leader</span></li></ul></li></ol><p class="wait"><b>Now</b> Waiting for my SBL result, the last of my 13 papers.</p></div></section>
+<section class="band skills" id="skills"><div class="rings" style="--w:clamp(260px,40vw,560px);right:-9%;top:8%" data-p=".22" aria-hidden="true"></div><div class="rings" style="--w:clamp(130px,16vw,230px);left:-4%;bottom:6%" data-p="-.16" aria-hidden="true"></div><h2>What I bring to an audit team</h2><ul class="grid">
+<li style="--b:var(--b1)"><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path class="f" d="M14 8H62V84H14Z"/><path d="M14 8H62V84H14ZM26 26H50M26 40H50M26 54H40"/><g class="lens g"><circle cx="62" cy="58" r="15" fill="#ffffff22"/><path d="M73 69 86 82"/></g></svg><h3>Audit and assurance</h3><p>Audit planning, sampling, documentation and analytical review, learned through ACCA and EY Forage.</p></li>
+<li style="--b:var(--b2)"><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path class="f" d="M46 6 80 18V44Q78 72 46 88Q14 72 12 44V18Z"/><path d="M46 6 80 18V44Q78 72 46 88Q14 72 12 44V18Z"/><path d="M34 26V68"/><path class="flag g" fill="#ffffff22" d="M34 28H62L55 38 62 48H34Z"/></svg><h3>Risk and fraud</h3><p>Risk assessment, internal controls and spotting red flags for error or fraud, learned through ACCA.</p></li>
+<li style="--b:var(--b3)"><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path d="M8 84H86"/><rect class="bar f" x="16" y="52" width="16" height="32"/><rect class="bar f" x="40" y="36" width="16" height="48"/><rect class="bar f" x="64" y="18" width="16" height="66"/><path class="dr g" pathLength="1" d="M14 42 40 24 56 30 82 6"/></svg><h3>Financial reporting</h3><p>Working knowledge of IFRS and IAS, preparing and interpreting basic financial information.</p></li>
+<li style="--b:var(--b4)"><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path class="f" d="M6 18Q28 8 46 20Q64 8 86 18V80Q64 70 46 82Q28 70 6 80Z"/><path d="M6 18Q28 8 46 20Q64 8 86 18V80Q64 70 46 82Q28 70 6 80ZM46 20V82M16 34Q26 30 36 35M16 48Q26 44 36 49"/><path class="dr g" pathLength="1" d="M56 46 63 55 77 34"/></svg><h3>Accounting</h3><p>Bookkeeping, ledgers, and bank, supplier and customer reconciliations, done hands-on at PA Fruits.</p></li></ul>
 <ul class="tools" aria-label="Software"><li>Excel</li><li>Power BI</li><li>Xero</li><li>QuickBooks</li><li>Word</li><li>SQL (basic)</li></ul></section>
-<section class="band work" id="work"><h2>Hands-on accounting experience</h2><div class="job"><div><h3>Junior Accountant</h3><p>PA Fruits</p><p class="soft">June to November 2024</p></div>
-<ul><li>Recorded daily cash book and expense entries accurately and on time.</li><li>Processed supplier invoices and followed up on receivables to support timely collections and correct payments.</li><li>Maintained ledgers and reconciled accounts to keep financial records accurate and up to date.</li><li>Prepared reports and maintained financial data using accounting software and Microsoft Excel.</li><li>Organised and filed financial documents so records were complete and easy to find.</li></ul></div></section>
-<section class="band two" style="padding-top:0"><div><h2>Certifications</h2><ul><li><span>EY Forage Audit Job Simulation</span><span class="soft">2025</span></li><li><span>Data Analytics</span><span class="soft">Power BI, Advanced Excel, SQL</span></li><li>QuickBooks Online</li><li>Xero</li></ul></div><div><h2>Languages</h2><ul><li><span>Malayalam</span><span class="soft">Native</span></li><li><span>English</span><span class="soft">Read, speak, write</span></li><li><span>Hindi</span><span class="soft">Speak</span></li></ul></div></section>
-<section class="band cvband" id="cv"><div class="cvtop"><h2>My CV</h2><a class="btn dl" href="Mohammed-Shamil-P-CV.pdf" download>Download CV (PDF)</a></div><article class="cv">
+<section class="band work" id="work"><div class="rings" style="--w:clamp(220px,30vw,430px);left:-8%;top:20%" data-p=".2" aria-hidden="true"></div><h2>Hands-on accounting experience</h2><div class="job"><div><h3>Junior Accountant</h3><p>PA Fruits</p><p class="soft">June to November 2024</p></div>
+<ul><li><svg viewBox="0 0 21 21" aria-hidden="true"><path pathLength="1" d="M3 11 8 17 18 4"/></svg>Recorded daily cash book and expense entries accurately and on time.</li><li><svg viewBox="0 0 21 21" aria-hidden="true"><path pathLength="1" d="M3 11 8 17 18 4"/></svg>Processed supplier invoices and followed up on receivables to support timely collections and correct payments.</li><li><svg viewBox="0 0 21 21" aria-hidden="true"><path pathLength="1" d="M3 11 8 17 18 4"/></svg>Maintained ledgers and reconciled accounts to keep financial records accurate and up to date.</li><li><svg viewBox="0 0 21 21" aria-hidden="true"><path pathLength="1" d="M3 11 8 17 18 4"/></svg>Prepared reports and maintained financial data using accounting software and Microsoft Excel.</li><li><svg viewBox="0 0 21 21" aria-hidden="true"><path pathLength="1" d="M3 11 8 17 18 4"/></svg>Organised and filed financial documents so records were complete and easy to find.</li></ul></div></section>
+<section class="band ey" id="forage"><h2>EY Forage audit simulation</h2><p class="soft">In 2025 I completed the EY Audit Job Simulation on Forage, an online, self-paced set of mock client tasks. Each one gave me a small business scenario to work through, so I could connect textbook theory with how audit work is really done.</p><ol class="how"><li><b>Read the scenario</b><span>A short example of how a client business runs.</span></li><li><b>Worked on the task</b><span>A mock client task, submitted online.</span></li><li><b>Compared my answer</b><span>Checked against the model answer from EY.</span></li></ol><h3 class="sub">What it built, alongside my ACCA papers</h3><ul class="flow"><li><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path class="f" d="M14 8H62V84H14Z"/><path d="M14 8H62V84H14ZM26 26H50M26 40H50M26 54H40"/><g class="lens g"><circle cx="62" cy="58" r="15" fill="#ffffff22"/><path d="M73 69 86 82"/></g></svg><h3>Audit planning</h3><p>Decide where the accounts are most likely to be wrong, and what to test.</p></li><li><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><g class="f"><rect x="8" y="8" width="20" height="20"/><rect x="36" y="8" width="20" height="20"/><rect x="64" y="8" width="20" height="20"/><rect x="8" y="36" width="20" height="20"/><rect x="64" y="36" width="20" height="20"/><rect x="8" y="64" width="20" height="20"/><rect x="36" y="64" width="20" height="20"/></g><rect class="g" x="36" y="36" width="20" height="20"/><rect class="g" x="64" y="64" width="20" height="20"/><path class="dr g" pathLength="1" d="M40 46 45 51 53 40"/></svg><h3>Sampling</h3><p>Choose which transactions to check when there are too many to check them all.</p></li><li><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path class="f" d="M16 6H60L78 24V86H16Z"/><path d="M16 6H60L78 24V86H16ZM60 6V24H78M28 40H64M28 54H64"/><path class="dr g" pathLength="1" d="M28 69 35 76 48 61"/></svg><h3>Documentation</h3><p>Record what was tested and what was found, so another person can follow it.</p></li><li><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path d="M8 84H86"/><rect class="bar f" x="16" y="52" width="16" height="32"/><rect class="bar f" x="40" y="36" width="16" height="48"/><rect class="bar f" x="64" y="18" width="16" height="66"/><path class="dr g" pathLength="1" d="M14 42 40 24 56 30 82 6"/></svg><h3>Analytical review</h3><p>Compare figures with what you would expect, and ask why when they differ.</p></li></ul><p class="learn"><b>What I took from it:</b> a clearer view of how audit theory becomes day-to-day work, and practice in checking my own answers against a professional one.</p></section>
+<section class="band certs" id="certificates"><h2>Certificates</h2><ul class="grid"><li><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path class="f" d="M6 10H86V66H6Z"/><path d="M50 66H6V10H86V66H82M20 26H60M20 40H44"/><g class="lens g"><circle cx="66" cy="54" r="13"/><path d="M58 65V86L66 80 74 86V65"/></g></svg><h3>EY Forage Audit Job Simulation</h3><p>Completed online, 2025</p></li><li><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path class="f" d="M6 10H86V66H6Z"/><path d="M50 66H6V10H86V66H82M20 26H60M20 40H44"/><g class="lens g"><circle cx="66" cy="54" r="13"/><path d="M58 65V86L66 80 74 86V65"/></g></svg><h3>Data Analytics</h3><p>Power BI, Advanced Excel, SQL</p></li><li><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path class="f" d="M6 10H86V66H6Z"/><path d="M50 66H6V10H86V66H82M20 26H60M20 40H44"/><g class="lens g"><circle cx="66" cy="54" r="13"/><path d="M58 65V86L66 80 74 86V65"/></g></svg><h3>QuickBooks Online</h3><p>Accounting software</p></li><li><svg class="ic" viewBox="0 0 92 92" aria-hidden="true"><path class="f" d="M6 10H86V66H6Z"/><path d="M50 66H6V10H86V66H82M20 26H60M20 40H44"/><g class="lens g"><circle cx="66" cy="54" r="13"/><path d="M58 65V86L66 80 74 86V65"/></g></svg><h3>Xero</h3><p>Accounting software</p></li></ul></section>
+<section class="band two lang" style="padding-top:0"><div><h2>Languages</h2><ul><li><span>Malayalam</span><span class="soft">Native</span></li><li><span>English</span><span class="soft">Read, speak, write</span></li><li><span>Hindi</span><span class="soft">Speak</span></li></ul></div></section>
+<section class="band cvband" id="cv"><div class="rings" style="--w:clamp(300px,46vw,640px);right:-14%;top:12%" data-p=".12" aria-hidden="true"></div><div class="rings" style="--w:clamp(200px,28vw,400px);left:-10%;bottom:12%" data-p="-.09" aria-hidden="true"></div><div class="cvtop"><h2>My CV</h2><a class="btn dl" href="Mohammed-Shamil-P-CV.pdf" download>Download CV (PDF)</a></div><div class="desk"><article class="cv">
 <header><h3>Mohammed Shamil P</h3><p><b>ACCA Finalist | B.Com Graduate</b></p><p>Calicut, Kerala (Open to relocate) | <a href="mailto:shamilpalathingaljob@gmail.com">shamilpalathingaljob@gmail.com</a> | <a href="https://www.linkedin.com/in/shamil-palathingal-7b41382a3/" target="_blank" rel="noopener">LinkedIn</a></p></header>
 <h4>Professional summary</h4><p>ACCA Finalist (12 of 13 papers completed, final paper result awaited) and B.Com (Computer Application) graduate with five months of hands-on experience as a Junior Accountant, handling daily entries, supplier invoices, receivables and ledger reconciliations. Built audit and assurance knowledge through ACCA and the EY Forage Audit Job Simulation, and comfortable working in Excel, Xero, QuickBooks and Power BI. Looking for a trainee or junior role in an audit, assurance or accounting team.</p>
-<h4>Professional experience</h4><div class="r"><b>Junior Accountant | PA Fruits</b><b>June 2024 – November 2024</b></div><ul><li>Recorded daily cash book and expense entries accurately and on time.</li><li>Processed supplier invoices and followed up on receivables to support timely collections and correct payments.</li><li>Maintained ledgers and reconciled accounts to keep financial records accurate and up to date.</li><li>Prepared reports and maintained financial data using accounting software and Microsoft Excel.</li><li>Organised and filed financial documents so records were complete and easy to find.</li></ul><h4>Education</h4><div class="r"><b>Association of Chartered Certified Accountants (ACCA) – ACCA Finalist</b><b>June 2024 – Present</b></div><ul><li>12 of 13 papers completed; final paper, Strategic Business Leader (SBL), written and result awaited.</li><li>Since December 2024, focused on completing the remaining ACCA papers.</li><li>Studied IFRS/IAS, audit and assurance, and accounting and auditing standards, and how they apply to real business scenarios.</li></ul><div class="r"><b>Bachelor of Commerce (B.Com) – Computer Application, PMST College, Calicut University</b><b>June 2021 – April 2024</b></div><ul><li>Combined commerce and accounting coursework with computer application skills.</li><li>Developed a solid foundation in accounting, financial reporting and business fundamentals.</li></ul><h4>Skills and competencies</h4><ul><li><b>Financial Reporting &amp; Standards:</b> Working knowledge of IFRS/IAS from ACCA; able to prepare and interpret basic financial information in line with these standards.</li><li><b>Audit &amp; Assurance (ACCA and EY Forage):</b> Audit planning, audit sampling, documentation and analytical review, learned through ACCA and the EY Forage Audit Job Simulation.</li><li><b>Risk &amp; Internal Controls (ACCA):</b> Risk assessment, internal controls and spotting red flags that may point to error or fraud.</li><li><b>Bookkeeping &amp; Reconciliation:</b> Recording transactions, maintaining ledgers and matching records with bank, supplier and customer balances, done hands-on at PA Fruits.</li><li><b>Data Analysis &amp; Reporting:</b> Financial statement analysis and reporting using Excel, Power BI and basic SQL.</li><li><b>Digital Tools &amp; Software:</b> MS Excel, MS Word, Power BI, Xero, QuickBooks and SQL (basic).</li><li><b>Soft Skills:</b> Careful with detail, honest and reliable with deadlines; communicates clearly and works well in a team.</li></ul><h4>Languages</h4><ul><li>English (Read, Speak, Write)</li><li>Hindi (Speak)</li><li>Malayalam (Native)</li></ul><h4>Additional information</h4><ul><li><b>Certifications:</b> Data Analytics (Power BI, Advanced Excel, SQL); EY Forage Audit Job Simulation (2025); QuickBooks Online; Xero.</li><li>Values integrity, accuracy and professionalism in all work, and committed to continuous learning.</li></ul></article></section>
-<section class="band contact" id="contact"><h2>Hiring for audit?</h2><p>I would be glad to talk about trainee and junior roles in audit, assurance and accounting.</p>
+<h4>Professional experience</h4><div class="r"><b>Junior Accountant | PA Fruits</b><b>June 2024 – November 2024</b></div><ul><li>Recorded daily cash book and expense entries accurately and on time.</li><li>Processed supplier invoices and followed up on receivables to support timely collections and correct payments.</li><li>Maintained ledgers and reconciled accounts to keep financial records accurate and up to date.</li><li>Prepared reports and maintained financial data using accounting software and Microsoft Excel.</li><li>Organised and filed financial documents so records were complete and easy to find.</li></ul><h4>Education</h4><div class="r"><b>Association of Chartered Certified Accountants (ACCA) – ACCA Finalist</b><b>June 2024 – Present</b></div><ul><li>12 of 13 papers completed; final paper, Strategic Business Leader (SBL), written and result awaited.</li><li>Since December 2024, focused on completing the remaining ACCA papers.</li><li>Studied IFRS/IAS, audit and assurance, and accounting and auditing standards, and how they apply to real business scenarios.</li></ul><div class="r"><b>Bachelor of Commerce (B.Com) – Computer Application, PMST College, Calicut University</b><b>June 2021 – April 2024</b></div><ul><li>Combined commerce and accounting coursework with computer application skills.</li><li>Developed a solid foundation in accounting, financial reporting and business fundamentals.</li></ul><h4>Skills and competencies</h4><ul><li><b>Financial Reporting &amp; Standards:</b> Working knowledge of IFRS/IAS from ACCA; able to prepare and interpret basic financial information in line with these standards.</li><li><b>Audit &amp; Assurance (ACCA and EY Forage):</b> Audit planning, audit sampling, documentation and analytical review, learned through ACCA and the EY Forage Audit Job Simulation.</li><li><b>Risk &amp; Internal Controls (ACCA):</b> Risk assessment, internal controls and spotting red flags that may point to error or fraud.</li><li><b>Bookkeeping &amp; Reconciliation:</b> Recording transactions, maintaining ledgers and matching records with bank, supplier and customer balances, done hands-on at PA Fruits.</li><li><b>Data Analysis &amp; Reporting:</b> Financial statement analysis and reporting using Excel, Power BI and basic SQL.</li><li><b>Digital Tools &amp; Software:</b> MS Excel, MS Word, Power BI, Xero, QuickBooks and SQL (basic).</li><li><b>Soft Skills:</b> Careful with detail, honest and reliable with deadlines; communicates clearly and works well in a team.</li></ul><h4>Languages</h4><ul><li>English (Read, Speak, Write)</li><li>Hindi (Speak)</li><li>Malayalam (Native)</li></ul><h4>Additional information</h4><ul><li><b>Certifications:</b> Data Analytics (Power BI, Advanced Excel, SQL); EY Forage Audit Job Simulation (2025); QuickBooks Online; Xero.</li><li>Values integrity, accuracy and professionalism in all work, and committed to continuous learning.</li></ul></article></div></section>
+<section class="band contact" id="contact"><div class="close" aria-hidden="true"><div class="ball" data-p=".34"></div><div class="wave b"><svg viewBox="0 0 2880 240" preserveAspectRatio="none"><path fill="" d="M0 95Q240 60 480 95T960 95T1440 95T1920 95T2400 95T2880 95V240H0Z"/></svg></div><div class="wave c"><svg viewBox="0 0 2880 240" preserveAspectRatio="none"><path fill="" d="M0 132Q180 112 360 132T720 132T1080 132T1440 132T1800 132T2160 132T2520 132T2880 132V240H0Z"/></svg></div></div><h2>Hiring for audit?</h2><p>I would be glad to talk about trainee and junior roles in audit, assurance and accounting.</p>
 <a class="mail" id="mail" href="mailto:shamilpalathingaljob@gmail.com">shamilpalathingaljob@gmail.com</a>
 <div class="btns"><button class="btn main" id="copy" type="button" aria-live="polite">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/shamil-palathingal-7b41382a3/" target="_blank" rel="noopener">Message me on LinkedIn</a></div></section>
-</main><footer><span>Mohammed Shamil P, Calicut, Kerala</span><a href="#top">Back to top</a></footer>
+</main>
+<dialog id="quick" aria-labelledby="qt"><div class="qh"><div class="qp"><img src="photo.webp" width="366" height="472" alt=""></div><div><h2 id="qt">Mohammed Shamil P</h2><p>ACCA finalist and B.Com graduate</p></div><button class="qx" type="button" aria-label="Close"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3 15 15M15 3 3 15"/></svg></button></div><dl><div><dt>Target role</dt><dd>Trainee or junior in audit, assurance or accounting</dd></div><div><dt>Availability</dt><dd>Can join immediately</dd></div><div><dt>Location</dt><dd>Calicut, Kerala. Open to relocate</dd></div><div><dt>ACCA</dt><dd>12 of 13 papers done, SBL result awaited</dd></div><div><dt>Degree</dt><dd>B.Com, Computer Application</dd></div><div><dt>Experience</dt><dd>Junior Accountant, PA Fruits, June to November 2024</dd></div><div><dt>Software</dt><dd>Excel, Power BI, Xero, QuickBooks, SQL (basic)</dd></div><div><dt>Languages</dt><dd>English, Malayalam, Hindi</dd></div></dl><div class="qf"><a id="qmail" href="mailto:shamilpalathingaljob@gmail.com">shamilpalathingaljob@gmail.com</a><div class="btns"><a class="btn main dlx" href="Mohammed-Shamil-P-CV.pdf" download>Download CV</a><button class="btn" id="qcopy" type="button" aria-live="polite">Copy email</button><a class="btn" href="https://www.linkedin.com/in/shamil-palathingal-7b41382a3/" target="_blank" rel="noopener">LinkedIn</a></div></div></dialog><footer><span>Mohammed Shamil P, Calicut, Kerala</span><a href="#top">Back to top</a></footer>
 <script>{
-const links=[...document.querySelectorAll('nav a:not(.home)')],secs=links.map(a=>document.querySelector(a.hash));
-const mark=()=>{const end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;let n=-1;secs.forEach((e,i)=>{if(e.getBoundingClientRect().top<innerHeight*.4)n=i});if(end)n=secs.length-1;links.forEach((a,i)=>i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),wait=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* menu highlight */
+const links=$$('nav a:not(.home)'),secs=links.map(a=>$(a.hash));
+const mark=()=>{const end=innerHeight+scrollY>=root.scrollHeight-4;let n=-1;secs.forEach((e,i)=>{if(e.getBoundingClientRect().top<innerHeight*.4)n=i});if(end)n=secs.length-1;links.forEach((a,i)=>i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
 addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
-document.querySelectorAll('.path li,.inst>li,.grid li,.job>*,.two>div,.cv').forEach(e=>{e.style.setProperty('--d',[...e.parentNode.children].indexOf(e)%4*.09+'s');e.classList.add('glide');io.observe(e)});
+
+/* recruiter quick view: opens from its button or from a link ending in #quick */
+const quick=$('#quick'),qc=$('#qcopy');
+const openQuick=()=>{if(!quick.open)quick.showModal()};
+$('#qopen').addEventListener('click',openQuick);
+quick.addEventListener('click',ev=>{if(ev.target===quick||ev.target.closest('.qx'))quick.close()});
+quick.addEventListener('close',()=>{if(location.hash==='#quick')history.replaceState(null,'',location.pathname+location.search)});
+addEventListener('hashchange',()=>location.hash==='#quick'&&openQuick());
+qc.addEventListener('click',async()=>{const a=$('#qmail');try{await navigator.clipboard.writeText(a.textContent);qc.textContent='Copied'}catch{getSelection().selectAllChildren(a);qc.textContent='Selected'}setTimeout(()=>qc.textContent='Copy email',2500)});
+
+/* copy email */
+const b=$('#copy'),m=$('#mail');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(m.textContent);b.textContent='Copied'}catch{getSelection().selectAllChildren(m);b.textContent='Selected, now copy it'}b.classList.add('ok');setTimeout(()=>{b.textContent='Copy email address';b.classList.remove('ok')},2500)});
+
+/* carousel of papers: drag, swipe or scroll to spin */
+const wheel=$('.wheel'),stage=$('.stage'),paps=$$('.pap'),big=$('.sun .big'),score=$('.score'),segs=$$('.score path'),DONE=+score.dataset.done;
+let spin=-Math.PI*2/8*7,vel=0,drag=null,W=0,rad=0;
+const orbit=()=>paps.forEach((p,i)=>{const a=spin+i/paps.length*Math.PI*2,x=Math.sin(a),z=Math.cos(a),s=.8+z*.28;
+  p.style.transform=`translate3d(${x*rad}px,${z*46}px,0) perspective(700px) scale(${s}) rotateY(${x*42}deg)`;p.style.zIndex=z>0?60+Math.round(z*40):Math.round(20+z*10);p.style.filter=z<-.2?'brightness(.86)':''});
+const size=()=>{W=wheel.offsetWidth;rad=Math.min(W/2-paps[0].offsetWidth*.42,430);wheel.style.setProperty('--rad',rad+'px')};
+size();orbit();
+
+if(!calm){
+root.classList.add('fx');
+
+/* split headings */
+let ci=0;const h1=$('h1');h1.setAttribute('aria-label',h1.textContent.replace(/\s+/g,' '));
+h1.innerHTML=h1.textContent.split(' ').map(w=>`<span class="nb" aria-hidden="true">${[...w].map(c=>`<span class="ch" style="--i:${ci++}">${c===' '?'&nbsp;':c}</span>`).join('')}</span>`).join(' ');
+const chars=$$('.ch');
+$$('main h2').forEach(h=>{h.classList.add('rise');h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="wm"><span class="wd" style="--i:${i}">${w}</span></span>`).join(' ')});
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.matches('.grid li,.flow li'))setTimeout(()=>play(e.target),500);io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+const rv=$$('.path li:not(.trk),.inst>li,.grid li,.flow li,.how li,.learn,.tools li,.job>div,.job li,.two li,.wait');
+rv.forEach(e=>{e.style.setProperty('--d',[...e.parentNode.children].indexOf(e)%6*.08+'s');e.classList.add('rv')});
+const watch=()=>[...rv,...$$('.rise')].forEach(e=>io.observe(e));
+
+/* play a card's drawing */
+const play=e=>{e.classList.remove('on');void e.offsetWidth;e.classList.add('on')};
+
+/* tilt towards a mouse or a finger */
+const tilt=(e,ev)=>{const r=e.getBoundingClientRect(),x=clamp((ev.clientX-r.left)/r.width,0,1),y=clamp((ev.clientY-r.top)/r.height,0,1),k=fine?20:26;
+  e.style.setProperty('--ty',(x-.5)*k+'deg');e.style.setProperty('--tx',(.5-y)*k+'deg');e.style.setProperty('--gx',x*100+'%');e.style.setProperty('--gy',y*100+'%')};
+const flat=e=>{e.classList.remove('held');e.style.setProperty('--ty','0deg');e.style.setProperty('--tx','0deg')};
+$$('.grid li,.inst>li,.flow li').forEach(e=>{e.classList.add('tilt');
+  e.addEventListener('pointerenter',ev=>{if(ev.pointerType==='mouse'){e.classList.add('held');play(e)}});
+  e.addEventListener('pointermove',ev=>tilt(e,ev));
+  e.addEventListener('pointerdown',ev=>{e.classList.add('held');tilt(e,ev);if(ev.pointerType!=='mouse')play(e)});
+  e.addEventListener('pointerleave',()=>flat(e));
+  for(const t of['pointerup','pointercancel'])e.addEventListener(t,ev=>{if(ev.pointerType!=='mouse')setTimeout(()=>flat(e),220)})});
+
+/* small touches that a finger can trigger too */
+const once=(e,c,ms)=>{e.classList.remove(c);void e.offsetWidth;e.classList.add(c);clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove(c),ms)};
+const both=(s,f)=>$$(s).forEach(e=>{e.addEventListener('pointerenter',ev=>ev.pointerType==='mouse'&&f(e));e.addEventListener('pointerdown',ev=>ev.pointerType!=='mouse'&&f(e))});
+both('.inst ul li',e=>once(e,'spin',800));
+$$('.tools li').forEach(e=>e.addEventListener('click',()=>once(e,'pop',820)));
+$$('.job li,.two li,.how li,.path li,.btn,nav a').forEach(e=>e.addEventListener('pointerdown',ev=>ev.pointerType!=='mouse'&&once(e,'held',650)));
+
+/* magnetic buttons, filled from where you enter */
+$$('.btn').forEach(e=>{
+  const at=ev=>{const r=e.getBoundingClientRect();e.style.setProperty('--bx',ev.clientX-r.left+'px');e.style.setProperty('--by',ev.clientY-r.top+'px');return r};
+  e.addEventListener('pointerenter',at);e.addEventListener('pointerdown',at);
+  if(fine)e.addEventListener('pointermove',ev=>{const r=e.getBoundingClientRect();e.style.setProperty('--mx',(ev.clientX-r.left-r.width/2)*.18+'px');e.style.setProperty('--my',(ev.clientY-r.top-r.height/2)*.28+'px')});
+  e.addEventListener('pointerleave',()=>{e.style.setProperty('--mx','0px');e.style.setProperty('--my','0px')})});
+
+/* letters lift away from the pointer */
+h1.addEventListener('pointermove',ev=>chars.forEach(c=>{const x=c.offsetLeft+c.offsetWidth/2+h1.getBoundingClientRect().left-(c.offsetParent===h1?0:h1.offsetLeft),d=Math.max(0,1-Math.abs(ev.clientX-x)/90),same=Math.abs(ev.clientY-c.getBoundingClientRect().top-c.offsetHeight/2)<c.offsetHeight;c.style.transform=d&&same?`translateY(${-d*14}px) rotateX(${d*24}deg)`:''}));
+for(const t of['pointerleave','pointerup','pointercancel'])h1.addEventListener(t,()=>chars.forEach(c=>c.style.transform=''));
+
+/* a burst for every click or tap, shaped by the look */
+let live=0;
+const add=(x,y,html,frames,o)=>{const d=document.createElement('div');d.className='pt';d.innerHTML=html;document.body.append(d);live++;const at=`translate(${x}px,${y}px) `;d.animate(frames.map(f=>({...f,transform:at+(f.transform||'')})),{fill:'both',easing:'cubic-bezier(.15,.8,.3,1)',...o}).onfinish=()=>{d.remove();live--}};
+const burst=(x,y,lite)=>{if(live>50)return;const st=getComputedStyle(root),c=st.getPropertyValue(lite?'--glow':'--hot'),k=root.dataset.look;
+  if(k==='pear')for(let i=0;i<3;i++)add(x,y,`<svg width="1" height="1"><ellipse rx="46" ry="18" fill="none" stroke="${c}" stroke-width="2"/></svg>`,[{transform:'scale(.1)',opacity:1},{transform:`scale(${1+i*.45})`,opacity:0}],{duration:900+i*160,delay:i*110});
+  else if(k==='ice'){add(x,y,`<svg width="1" height="1"><path d="M-15 0 -4 12 18 -16" fill="none" stroke="${c}" stroke-width="6"/></svg>`,[{transform:'scale(.2) rotate(-30deg)',opacity:1},{transform:'scale(1.15)',opacity:1,offset:.45},{transform:'scale(1) translateY(-14px)',opacity:0}],{duration:750});
+    for(let i=0;i<8;i++){const a=i/8*6.28+.3;add(x,y,`<svg width="1" height="1"><rect x="-4" y="-4" width="8" height="8" fill="${c}"/></svg>`,[{transform:'scale(1)',opacity:1},{transform:`translate(${Math.cos(a)*58}px,${Math.sin(a)*58}px) rotate(200deg) scale(.2)`,opacity:0}],{duration:650})}}
+  else{add(x,y,`<svg width="1" height="1"><circle r="24" fill="none" stroke="${c}" stroke-width="3"/></svg>`,[{transform:'scale(.1)',opacity:.9},{transform:'scale(1.5)',opacity:0}],{duration:650});
+    for(let i=0;i<12;i++){const a=i*30,l=i%2?34:50;add(x,y,`<svg width="1" height="1"><path d="M14 0H26" stroke="${c}" stroke-width="4" stroke-linecap="round"/></svg>`,[{transform:`rotate(${a}deg) scale(.3)`,opacity:1},{transform:`rotate(${a}deg) translateX(${l}px) scaleX(.2)`,opacity:0}],{duration:620})}}};
+const dark=t=>!!t.closest?.(root.dataset.look==='ice'?'.contact,footer,.grid li':'nav,.hero,.contact,footer,.grid li')||(root.dataset.look==='pear'&&!t.closest?.('.cv'));
+addEventListener('click',ev=>{if(ev.clientX||ev.clientY)burst(ev.clientX,ev.clientY,dark(ev.target)&&!ev.target.closest('.sun>p'))});
+
+/* cursor companion with a trail */
+const cur=$('.cur'),trail=$$('.cur i').map((e,i)=>({e,x:0,y:0,k:i?.42-i*.045:.2}));
+let mx=0,my=0,tx=0,ty=0,cx=0,cy=0;
+if(fine){
+  addEventListener('pointermove',ev=>{if(!cur.classList.contains('show'))trail.forEach(t=>{t.x=ev.clientX;t.y=ev.clientY});mx=ev.clientX;my=ev.clientY;tx=mx/innerWidth*2-1;ty=my/innerHeight*2-1;cur.classList.add('show');cur.classList.toggle('big',!!ev.target.closest?.('a,button,.tilt,.tools li,.wheel'));cur.classList.toggle('lite',dark(ev.target));wake()},{passive:true});
+  addEventListener('pointerdown',()=>cur.classList.add('down'));addEventListener('pointerup',()=>cur.classList.remove('down'));
+  root.addEventListener('pointerleave',()=>cur.classList.remove('show'));
+}else{
+  $('.hero').addEventListener('touchmove',ev=>{const t=ev.touches[0];tx=t.clientX/innerWidth*2-1;ty=t.clientY/innerHeight*2-1},{passive:true});
+  $('.hero').addEventListener('touchend',()=>{tx=ty=0},{passive:true});
 }
-const b=document.getElementById('copy'),m=document.getElementById('mail');
-b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(m.textContent);b.textContent='Copied'}catch{getSelection().selectAllChildren(m);b.textContent='Selected, now copy it'}setTimeout(()=>b.textContent='Copy email address',2500)});
-}</script></body></html>
+let near=false;new IntersectionObserver(es=>{near=es[0].isIntersecting;if(near)wake()}).observe(wheel);
+wheel.addEventListener('pointerdown',ev=>{drag=ev.clientX;vel=0;wheel.setPointerCapture(ev.pointerId)});
+wheel.addEventListener('pointermove',ev=>{if(drag===null)return;vel=(ev.clientX-drag)*.009;spin+=vel;drag=ev.clientX});
+for(const t of['pointerup','pointercancel'])wheel.addEventListener(t,()=>drag=null);
+
+/* one loop drives all depth; it rests when nothing moves */
+const layers=$$('.L').map(e=>({e,d:+e.dataset.d,s:+e.dataset.s||0,b:'b'in e.dataset,own:e.closest('.scene')})),deep=$$('[data-p]').map(e=>({e,p:+e.dataset.p})),path=$('.path'),desk=$('.desk'),cv=$('.cv'),bar=$('.bar1'),hero=$('.hero'),steps=$$('.path li:not(.trk)');
+let heroH=0,docH=0,pathT=0,pathH=0,deskT=0,until=0,run=false,last=0,lastY=0,tall=false;
+const top=e=>e.getBoundingClientRect().top+scrollY;
+const measure=()=>{size();heroH=hero.offsetTop+hero.offsetHeight;docH=root.scrollHeight-innerHeight;pathT=top(path);pathH=path.offsetHeight;deskT=top(desk);tall=innerWidth<=680;deep.forEach(o=>{const h=o.e.closest('section');o.c=top(h)+h.offsetHeight/2;o.h=h.offsetHeight/2+innerHeight/2});wake()};
+const frame=now=>{
+  const dt=Math.min(50,now-last||16)/16.7;last=now;const y=scrollY,vh=innerHeight,inHero=y<heroH;
+  const sx=fine?0:Math.sin(now/2300)*.45,sy=fine?0:Math.cos(now/2900)*.3,e=1-Math.pow(.92,dt);
+  cx+=(tx+sx-cx)*e;cy+=(ty+sy-cy)*e;
+  if(inHero){
+    const look=root.dataset.look,low=Math.max(0,y-Math.max(0,heroH-vh));
+    layers.forEach(l=>{if(l.own.dataset.for===look)l.e.style.transform=`translate3d(${-cx*l.d}px,${-cy*l.d*.45+(l.b?low:y)*l.s}px,0)`});
+    stage.style.setProperty('--ry',cx*13+'deg');stage.style.setProperty('--rx',-cy*9+'deg');stage.style.setProperty('--ix',cx*9+'px');stage.style.setProperty('--iy',Math.min(0,-y*.03)+'px');
+    }
+  if(near){if(drag===null){spin+=(.0045+vel)*dt+(y-lastY)*.0011;vel*=Math.pow(.95,dt)}orbit()}lastY=y;
+  bar.style.setProperty('--s',docH>0?y/docH:0);
+  const p=clamp((y+vh*.72-pathT)/(tall?pathH:vh*.42),0,1);path.style.setProperty('--p',p);steps.forEach((s,i)=>s.classList.toggle('lit',p>(tall?s.offsetTop/pathH:i/4)+.01));
+  desk.style.setProperty('--k',clamp((deskT-y-vh*.2)/(vh*.7),0,1));
+  deep.forEach(o=>{const d=o.c-(y+vh/2);if(Math.abs(d)<o.h+200)o.e.style.transform=`translate3d(${-cx*o.p*60}px,${d*o.p}px,0)`});
+  if(fine){let px=mx,py=my;trail.forEach((t,i)=>{const k=1-Math.pow(1-t.k,dt);t.x+=((i>1?px:mx)-t.x)*k;t.y+=((i>1?py:my)-t.y)*k;if(i){px=t.x;py=t.y}t.e.style.transform=`translate3d(${t.x}px,${t.y}px,0) scale(${i?1-i*.13:1})`})}
+  if(inHero||near||now<until)requestAnimationFrame(frame);else run=false};
+const wake=()=>{until=performance.now()+1400;if(!run){run=true;last=performance.now();requestAnimationFrame(frame)}};
+addEventListener('scroll',wake,{passive:true});addEventListener('resize',measure);addEventListener('load',measure);new ResizeObserver(measure).observe(document.body);
+
+/* loader, then the entrance */
+const load=$('.load'),num=$('.load strong'),ticks=$$('.load line');let skip=()=>{};
+load.addEventListener('click',ev=>{ev.stopPropagation();skip()});
+const enter=async quick=>{
+  root.classList.add('js');root.classList.remove('go');load.classList.remove('out');ticks.forEach(t=>t.classList.remove('on'));num.textContent='0';big.textContent='0';segs.forEach(s=>s.classList.remove('on'));
+  let go=false;skip=()=>go=true;
+  const ready=Promise.race([Promise.all([document.fonts.ready,$('.cut img').decode().catch(()=>{})]),wait(3500)]);
+  for(let i=0;i<DONE&&!go;i++){ticks[i].classList.add('on');num.textContent=i+1;await wait(quick?28:60+i*9)}
+  await ready;if(!go)await wait(quick?80:380);
+  measure();const r=stage.getBoundingClientRect(),seen=r.top<innerHeight&&r.bottom>0;load.style.setProperty('--cx',(seen?r.left+r.width/2:innerWidth/2)+'px');load.style.setProperty('--cy',(seen?r.top+r.height/2:innerHeight/2)+'px');
+  load.classList.add('out');await wait(180);root.classList.add('go');watch();
+  for(let i=1;i<=DONE;i++)setTimeout(()=>{big.textContent=i;segs[i-1].classList.add('on')},600+i*90);
+  await wait(1250);root.classList.remove('js');if(location.hash==='#quick')openQuick()};
+window.siteEnter=enter;
+let been=false;try{been=sessionStorage.getItem('seen');sessionStorage.setItem('seen','1')}catch{}
+measure();enter(been&&!window.PREVIEW);
+}else{root.classList.remove('js');if(location.hash==='#quick')openQuick()}
+}
+</script></body></html>
