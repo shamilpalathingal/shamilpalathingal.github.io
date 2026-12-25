@@ -1,0 +1,3 @@
+# Settings for how GitHub builds the website. No need to change this file.
+title: Shamil Palathingal Portfolio
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor]
